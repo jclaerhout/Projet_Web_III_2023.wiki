@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Julien Claerhout | jclaerhout | [Lien US] | [Lien US] 
+Julien Claerhout | jclaerhout | # [Lien](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-7--completion-profil-----julien) | [Lien US] 
 Maxence Demaiffe | Slywoud | [Lien US] | [Lien US] 
 Victor Cotton | vict918 | [Lien US] | [Lien US] 
 Oscar Misson | MissonO | [Lien US] | [Lien US] 
