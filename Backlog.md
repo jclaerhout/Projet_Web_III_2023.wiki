@@ -32,7 +32,7 @@ Exemple format US:
 
 * **Étape 1 (mode visiteur)** <br>
 
-Si nous ne sommes pas identifiés (voir User Story 11), nous arrivons sur la page chargée avec le Component _HomeNotConnected_. On y voit la structure de base du design de la page sauf qu'il n'y a aucune information affichée. Un élément Texte sera affiché en plus : "Veuillez vous connecter".
+blablabla
 
  <p align="center">
    <img align="center" src="https://github.com/VictoireMichel/integration_frontend/blob/newDevOps/Wiki/ScreenUS1-e1.jpg">
@@ -41,7 +41,7 @@ Si nous ne sommes pas identifiés (voir User Story 11), nous arrivons sur la pag
 
 * **Étape 2** <br>
 
-Si nous somme identifiés (voir User Story 11) mais que nous n'avons pas de pot connecté à notre compte (voir User Story 5) alors nous arrivons sur la page chargée avec le Component _HomeConnectedWithoutPot_. On y voit les mêmes informations que pour l'étape 1 mais également les 3 *Circle Progress Bar* qui, elles, sont initialisées à vide comme aucune donnée n'y est connectée. On y voit également un bouton "Ajouter une plante" qui lui, renvoie vers la liste de plantes (Voir User Story 3), afin de sélectionner le type de plante qu'on souhaite planter.
+blablabla
 
  <p align="center">
    <img align="center" src="https://github.com/VictoireMichel/integration_frontend/blob/newDevOps/Wiki/ScreenUS1-e2.jpg">
@@ -50,54 +50,40 @@ Si nous somme identifiés (voir User Story 11) mais que nous n'avons pas de pot 
 
 * **Étape 3** <br>
 
-Une fois que nous sommes identifiés (Voir User Story 11) et que nous avons connecté notre pot à notre compte (voir User Story 5) alors nous arrivons sur cette page qui est la principale. Elle est chargée grâce au Component _HomeConnectedWithPot_. Cette page ne servira que dans le but d'afficher des informations. 
+blablabla 
 
-1. On y verra une **image** de notre plante ainsi que son **nom**, ses taux d'**humidité** et de **luminosité** et depuis combien de **temps** elle est plantée. 
+1. blablabla  
 
-  Ces informations sont directement récupérées de la base de données et affichées dynamiquement dans des *Circle Progress Bar* (voir tips de cette US).
+  blablabla 
 
-  i. En ce qui concerne les **taux,** on les récupère via la requête à l'api suivante : "[https://pi2-ephec.herokuapp.com/data/last?potId=1](https://pi2-ephec.herokuapp.com/data/last?potId=1)". La valeur de l'id change en fonction du pot dont on veut les données.  (Voir tips de cette US pour l'utilisation)
+  i. blablabla 
 
-  ii. Au niveau de l'**âge**, on le récupère en faisant la requête à l'api suivante : "[https://pi2-ephec.herokuapp.com/pots/user?userId=1](https://pi2-ephec.herokuapp.com/pots/user?userId=1)". La valeur de l'id change en fonction du pot dont on veut les données.  (Voir tips de cette US pour l'utilisation)
+  ii. blablabla 
 
-  iii. Pour l'**image**, Elle est affichée selon l'id qui est récupéré dans la requête à l'api : [https://pi2-ephec.herokuapp.com/plants/all](https://pi2-ephec.herokuapp.com/plants/all). (Voir tips de cette US pour l'utilisation)
+  iii. blablabla 
 
-Lors du chargement de ces données, une animation de chargement est aperçue en attendant que l'application récupère et affiche les informations venant de la base de données via l'api. (Voir tips de cette US)
+blablabla 
 
  <p align="center">
    <img align="center" src="https://github.com/VictoireMichel/integration_frontend/blob/newDevOps/Wiki/ScreenUS1.png?raw=true">
 <p/>
 
-2. En dessous de tout ça, se trouve un **bouton** *Plus d'infos* qui lui est une navigation vers une autre fenêtre qui est celle de la User Story 2. 
-Lorsqu'on clique sur celui-ci, on est directement redirigé vers cette nouvelle fenêtre (component *MyPlantInfo*) qui affiche les informations de notre plante de manière plus détaillées.
+2. blablabla 
 
 <ins>Tips pour mener à bien le développement</ins> :
 
-* Pour utiliser les _**Circle Progress Bar**_ il faut d'abord les installer via la commande : `npm install --save react-native-progress-circle` <br>
--> Pour plus d'infos quant à leur utilisation : Voir [Liens Utiles](https://github.com/VictoireMichel/integration_frontend/wiki/Liens-utiles) dans le Wiki
+* blablabla 
 
-* Pour les taux, chaque "objet data" contiendra les attributs nécessaires. Ici ce sont **dataLuminosity** et **dataHumidity** qu'il faudra utiliser. <br>
--> Exemple d'utilisation : <br>
- _< ProgressCircle percent={item.dataLuminosity} > **ou** < ProgressCircle percent={item.dataHumidity} >_
+* blablabla 
 
-* Pour lâge, chaque "objet pot" contiendra l'attribut **dayCount**. C'est celui-ci qu'il faudra utiliser. <br>
--> Exemple d'utilisation : <br>
-_< ProgressCircle percent={item.dayCount} >_
-
-* Pour l'url de l'image, chaque "objet plante" à un attribut **picturePath**. Celui-ci doit être utilisé pour récupéré l'image souhaitée. <br>
--> exemple d'utilisation : _<Image source={{ uri:'http://51.77.203.95:3000/files/' + item.picturePath }} />_
-
-* Pour l'animation de chargement, le Component _**ActivityIndicator**_ est utilisé.
-
-* Afin de pouvoir personnaliser au mieux le **bouton** "Plus d'infos" : l'utilisation du Component _**TouchableOpacity**_ est fortement recommandée.
+* blablabla 
 
 
 <ins>Critères d'acceptation</ins> :
 
-* Étant donné que je suis sur la page, lorsque je ne suis pas connecté alors je vois un texte me demandant de me connecter.
-* Étant donné que je suis sur la page, lorsque je suis connecté mais que je n'ai pas de pot connecté à mon compte alors j'ai la possibilité d'ajouter une plante en cliquant sur le bouton d'ajout qui me redirigera vers la liste de plantes.
-* Étant donné que je suis sur la page, lorsque je suis connecté et que j'ai une plante dans mon pot connecté à mon compte alors je vois un résumé de l'état de ma plante.
-* Étant donné que je suis sur la page, lorsque je clique sur le bouton plus d'infos alors je suis redirigé vers les détails de l'état de ma plante.
+* blablabla 
+* blablabla 
+* blablabla 
 </p>
 
 </details>  
@@ -119,6 +105,21 @@ _< ProgressCircle percent={item.dayCount} >_
 <p>
 
 <ins>Description</ins> :
+Pour un utilisateur, l’étape qui suit l’inscription sera d’ajouter des informations à son profil. Certaines seront requise et d’autres facultative. Il sera plus avantageux pour les utilisateurs de compléter leur profil au maximum pour le rendre plus attrayant aux yeux de potentiel clients.
+Cette fonctionnalité sera accéssible grace à un bouton qui sera situé sur la page du profil pérsonnel. Ce bouton redirigera vers un formulaire.
+La tâche pourra être réalisée en plus ou moins 3 heures.
+
+Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
+	Requis :
+Nom + Prénom
+Date de naissance
+Facultatif : 
+Description personnel
+Sexe/genre
+Localisation
+Matériel utilisé/favori
+Experience proféssionnel
+
 
 </p>
 
