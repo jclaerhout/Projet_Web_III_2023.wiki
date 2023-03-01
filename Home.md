@@ -1,10 +1,10 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 11 - Projet [nom_projet]
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
+Julien Claerhout | jclaerhout | [Lien US] | [Lien US] 
 [nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
