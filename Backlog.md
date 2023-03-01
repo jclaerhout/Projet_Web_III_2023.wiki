@@ -27,6 +27,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 7. En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
 **Etudiant responsable : Julien**
 8. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
+**Etudiant responsable : Maxence**
 9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
 10. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
 **Etudiant responsable : Victor**
