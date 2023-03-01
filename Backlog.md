@@ -102,7 +102,6 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <ins>Description</ins> :  
 Pour un utilisateur, l’étape qui suit l’inscription sera d’ajouter des informations à son profil. Certaines seront requise et d’autres facultative. Il sera plus avantageux pour les utilisateurs de compléter leur profil au maximum pour le rendre plus attrayant aux yeux de potentiel clients.
 Cette fonctionnalité sera accéssible grace à un bouton qui sera situé sur la page du profil pérsonnel. Ce bouton redirigera vers un formulaire.
-La tâche pourra être réalisée en plus ou moins 3 heures.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
@@ -127,6 +126,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
    <img width="700" src="https://github.com/jclaerhout/Projet_Web_III_2023/blob/main/ImgWiki/US7.png?raw=true">
  <p/>
 
+Poid de l’US: ~8 heures
 </p>
 
 </details>
