@@ -12,7 +12,9 @@ Oscar Misson | MissonO | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Site de partage de photos pour passionnés et de mise en contact de professionnels avec de possibles clients. Le site permettra aux professionnels d'avoir une vitrine de leur travail. 
+Les possibles clients pourront les contacter via le site directement et faire des recherches en fonction de la catégorie de photo (nature, mariage, ...) ou de la région sélectionnée.
+Il y aura aussi un descriptif du matériel utilisé afin que chacun puisse avoir les informations complètes sur les photos.
 
 ## Technologies choisies
 
