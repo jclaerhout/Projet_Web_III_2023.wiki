@@ -111,17 +111,17 @@ La tâche pourra être réalisée en plus ou moins 3 heures.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
- Requis :
+ Requis :  
 
-  *Nom + Prénom
-  *Date de naissance
- Facultatif : 
+  *Nom + Prénom  
+  *Date de naissance  
+ Facultatif :  
 
-  *Description personnel
-  *Sexe/genre
-  *Localisation
-  *Matériel utilisé/favori
-  *Experience proféssionnel
+  *Description personnel  
+  *Sexe/genre  
+  *Localisation  
+  *Matériel utilisé/favori  
+  *Experience proféssionnel  
 
 
 </p>
