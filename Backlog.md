@@ -119,6 +119,8 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
   * Matériel utilisé/favori  
   * Experience proféssionnel  
 
+<ins>Critères d'acceptation</ins> :  
+
 <ins>Exemple de résultat attendu</ins> :  
 
  <p>
