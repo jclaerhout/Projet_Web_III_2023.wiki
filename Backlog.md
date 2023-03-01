@@ -37,9 +37,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -51,9 +49,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -65,9 +61,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -79,9 +73,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -93,9 +85,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -174,9 +164,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -212,9 +200,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -226,9 +212,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -240,9 +224,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -254,9 +236,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -268,9 +248,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -282,9 +260,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -296,9 +272,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -310,9 +284,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -324,9 +296,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
@@ -338,9 +308,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <details><summary>Détails</summary>
 
 <p>
-
 <ins>Description</ins> :
-
 </p>
 
 </details>
