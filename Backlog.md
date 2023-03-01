@@ -75,8 +75,33 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 </details>
 
 ***
-5. En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
-6. En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
+### **US 5 : Connexion au profil**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 6 : Deconnexion du profil**  -- attribution
+- En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
 ***
 ### **US 7 : Completion profil**  -- Julien
 
