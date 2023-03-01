@@ -18,9 +18,9 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 ***
-### **US 1 : Accés au site**  -- attribution
+### **US 1 : Page d'Accueil**  -- attribution
 
-- En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site  
+- En tant qu'utilisateur je souhaite avoir accès à une page de présentation du site afin d'en connaitre le rôle 
 
 <details><summary>Détails</summary>
 
