@@ -112,7 +112,17 @@ _< ProgressCircle percent={item.dayCount} >_
 ***
 ### **US 7 : Completion profil**  -- Julien
 
-  En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
+- En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
 
 ***
 8. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil  
