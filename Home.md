@@ -4,9 +4,9 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Julien Claerhout | jclaerhout | # [Lien](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-7--completion-profil-----julien) | [Lien US] 
-Maxence Demaiffe | Slywoud | [Lien US] | [Lien US] 
-Victor Cotton | vict918 | [Lien US] | [Lien US] 
+Julien Claerhout | jclaerhout | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-7--completion-profil-----julien) | [Lien US] 
+Maxence Demaiffe | Slywoud | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-8--mettre-en-ligne-des-photos-sur-son-profil-personnel-----maxence) | [Lien US] 
+Victor Cotton | vict918 | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-10--cr%C3%A9ation-galerie-photo-----victor) | [Lien US] 
 Oscar Misson | MissonO | [Lien US] | [Lien US] 
 
 
