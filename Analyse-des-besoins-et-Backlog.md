@@ -18,11 +18,11 @@ Cela laisse le temps au client de réfléchir de son côté aux différentes env
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+| Date         | Eléments discutés      | Feedback du client |
+|--------------|------------------------|--------------------|
+|  12/02/2023  | Présentation du projet |                    |
+|  19/02/2023  | Analyse des besoins    |                    |
+|  23/02/2023  |                        |                    |
 
 
 # Description du Projet
