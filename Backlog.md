@@ -18,6 +18,7 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 Exemple format US:  
+***
 ### **US 1 : Accueil**  -- Victoire
 
 - En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la plante actuellement plantée dans notre pot.
@@ -100,7 +101,7 @@ _< ProgressCircle percent={item.dayCount} >_
 </p>
 
 </details>
-
+***
 
 1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
 2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
