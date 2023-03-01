@@ -29,7 +29,7 @@ Il y aura aussi un descriptif du matériel utilisé afin que chacun puisse avoir
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://github.com/users/jclaerhout/projects/1/views/1)
+* [Gestionnaire de tâches](https://github.com/users/jclaerhout/projects/1)
 * [Gestionnaire de temps](https://app.clockify.me/shared/63ff250da2a90b023416a6f2)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
