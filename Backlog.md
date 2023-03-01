@@ -113,15 +113,16 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
  Requis :  
 
-  *Nom + Prénom  
-  *Date de naissance  
+  * Nom + Prénom  
+  * Date de naissance  
+
  Facultatif :  
 
-  *Description personnel  
-  *Sexe/genre  
-  *Localisation  
-  *Matériel utilisé/favori  
-  *Experience proféssionnel  
+  * Description personnel  
+  * Sexe/genre  
+  * Localisation  
+  * Matériel utilisé/favori  
+  * Experience proféssionnel  
 
 
 </p>
