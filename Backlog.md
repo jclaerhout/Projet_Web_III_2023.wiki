@@ -102,14 +102,19 @@ _< ProgressCircle percent={item.dayCount} >_
 
 </details>  
 ***  
+
 1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
 2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
 3. En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
 4. En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
 5. En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
 6. En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
-7. En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
-**Etudiant responsable : Julien**
+***
+### **US 7 : Completion profil**  -- Julien
+
+  En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
+
+***
 8. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil  
 **Etudiant responsable : Maxence**
 9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
