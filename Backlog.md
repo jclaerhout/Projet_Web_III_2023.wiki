@@ -70,7 +70,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <ins>Exemple de résultat attendu</ins> :  
 
  <p>
-   <img src="https://github.com/jclaerhout/Projet_Web_III_2023/blob/main/ImgWiki/US7.png?raw=true">
+   <img width="400" src="https://github.com/jclaerhout/Projet_Web_III_2023/blob/main/ImgWiki/US7.png?raw=true">
  <p/>
 
 </p>
