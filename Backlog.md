@@ -130,8 +130,35 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 </details>
 
 ***
-8. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil  
-**Etudiant responsable : Maxence**
+***
+### **US 8 : Mettre en ligne des photos sur son profil personnel**  -- Maxence
+
+- En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bouton  mettre en ligne des photos sur son profil personnel qui seront visibles par d’autres utilisateurs en dessous de ses informations personnelles.
+
+Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
+
+ Critères d’acceptations:
+  * Un bouton “Mettre en ligne des photos” sera disponible sur le profil.
+  * Les photos sont visibles sur le profil personnel de l’utilisateur.
+  * Avant de poster une photo sur mon profil personnel, une demande confirmant l’action est  requise.
+  
+ Poid de l’US:
+  ~10 heures
+
+
+
+</p>
+
+</details>
+
+***
 9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
 10. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
 **Etudiant responsable : Victor**
