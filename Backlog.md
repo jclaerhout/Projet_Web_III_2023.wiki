@@ -170,7 +170,19 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 </details>
 
 ***
-9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
+### **US 9 : Suppression de photo personnelle**  -- attribution
+- En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
 ***
 ### **US 10 : Création galerie photo**  -- Victor
 -  En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
@@ -196,16 +208,146 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 </details>
 
 ***
-11. En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
-12. En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
-13. En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
-14. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
-15. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher tous les utilisateurs qui proposent des services aux alentours d’un lieu donné afin d’avoir les services proches de moi ou de mon besoin
-16. En tant qu’utilisateur, je souhaite pouvoir rechercher des photos en fonction de filtres choisis afin de ne voir que les photos qui m’intéressent
-17. En tant qu’utilisateur connecté, je souhaite pouvoir contacter un autre utilisateur connecté afin de lui poser des questions d’ordre pratiques et commerciales
-18. En tant qu’administrateur, je souhaite que les photos qui sont postées sur le site soient vérifiées avant la mise en ligne afin que celles-ci respectent bien les conditions d’utilisation du site
-19. En tant qu’administrateur, je souhaite recevoir une notification des photos signalées afin de vérifier la photo
-20. En tant qu'utilisateur connecté je souhaite modifier les informations de mon profil afin de mettre à jour mes coordonnées, tarifs ou autre 
+### **US 11 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 12 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 13 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 14 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 15 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher tous les utilisateurs qui proposent des services aux alentours d’un lieu donné afin d’avoir les services proches de moi ou de mon besoin
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 16 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur, je souhaite pouvoir rechercher des photos en fonction de filtres choisis afin de ne voir que les photos qui m’intéressent
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 17 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’utilisateur connecté, je souhaite pouvoir contacter un autre utilisateur connecté afin de lui poser des questions d’ordre pratiques et commerciales
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 18 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’administrateur, je souhaite que les photos qui sont postées sur le site soient vérifiées avant la mise en ligne afin que celles-ci respectent bien les conditions d’utilisation du site
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 19 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu’administrateur, je souhaite recevoir une notification des photos signalées afin de vérifier la photo
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 20 : Ajout de photo sur mon profil**  -- attribution
+- En tant qu'utilisateur connecté je souhaite modifier les informations de mon profil afin de mettre à jour mes coordonnées, tarifs ou autre 
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
 
 [Pour rappel :
  
