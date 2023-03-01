@@ -24,7 +24,23 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 1. Contexte
 
-2. Description  du besoin 
+Dans le cadre du cours de développement web, nous avons pour objectif de répondre à un besoin client. Ce besoin client nécessite le développement d’une plateforme web destinée à la photographie. 
+
+2. Description  du besoin
+
+Notre client désirerait avoir une plateforme web dédiée au monde de la photo où il pourrait partager, suivre et se mettre en relation avec d’autres passionnés de la photo. 
+Cette plateforme se veut professionnelle en mettant l’accent sur l’aspect technique de la photographie, notamment sur la mise en avant du matériel utilisé.
+La mise en relation entre client et professionnel est également un objectif au développement de ce site. 
+Cette plateforme présente  donc plusieurs fonctionnalités :
+- Mettre en avant des réalisations des photographes professionnel ou amateur à travers un compte public
+- Proposer un système de découverte des utilisateurs, cela à travers des recherches filtrantes (type, lieux, etc)
+- Partager des photos et des projets réalisés à son cercle “d’amis” à travers une page découverte
+- Créer ses propres galeries de photos
+- Mettre en avant le matériel photos utilisé
+- Proposer de la visibilité au travers d’un profil personnel, qu’il soit amateur ou professionnel
+
+
+Le client est un étudiant situé à Louvain-La-Neuve. Il présente une grande passion pour la photo, qu’il exerce sur son temps libre.   
 
 _[claire et complète + comment il se débrouille actuellement]_
 
@@ -34,8 +50,11 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 4. Objectif / valeur ajoutée du projet pour le client 
 
+Bénéficier d’un site de passionnés et professionnels de la photographie.
+
 5. Contraintes 
 
+Le client a laissé libre choix à l’implémentation du projet, que ce soit en termes de charte graphique et choix des technologies
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 6. Alternatives existantes
