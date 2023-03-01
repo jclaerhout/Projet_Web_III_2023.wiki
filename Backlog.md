@@ -102,8 +102,31 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 ***
 9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
-10. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
-**Etudiant responsable : Victor**
+***
+### **US 10 : Création galerie photo**  -- Victor
+-  En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bouton  mettre en ligne des photos sur son profil personnel qui seront visibles par d’autres utilisateurs en dessous de ses informations personnelles.
+
+Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
+
+ Critères d’acceptations:
+  * blablba  
+
+ Poid de l’US:
+  ~10 heures
+
+
+
+</p>
+
+</details>
+
+***
 11. En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
 12. En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
 13. En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
