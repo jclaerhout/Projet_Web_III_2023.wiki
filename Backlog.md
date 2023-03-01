@@ -130,7 +130,6 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 </details>
 
 ***
-***
 ### **US 8 : Mettre en ligne des photos sur son profil personnel**  -- Maxence
 
 - En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
