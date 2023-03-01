@@ -100,7 +100,7 @@ _< ProgressCircle percent={item.dayCount} >_
 * Étant donné que je suis sur la page, lorsque je clique sur le bouton plus d'infos alors je suis redirigé vers les détails de l'état de ma plante.
 </p>
 
-</details>
+</details>  
 ***
 
 1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
