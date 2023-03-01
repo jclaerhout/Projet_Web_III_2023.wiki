@@ -18,7 +18,21 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 ***
-1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
+### **US 1 : Accés au site**  -- attribution
+
+- En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site  
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
 2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
 3. En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
 4. En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
