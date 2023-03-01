@@ -2,11 +2,16 @@
 
 1. Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Actuellement étudiant en bio-ingénieur à l'UC Louvain (master I), notre client est un passionné de photographie depuis maintenant quelques années.
+Il exerce sa passion principalement durant son temps libre et surtout lorsqu'il voyage.
 
 # Contacts avec le client
 
 1. Organisation des interactions avec le client
+
+Nous avons convenu avec notre client qu'il était bon de faire une réunion hebdomadaire.
+En effet, nous trouvons qu'une réunion par semaine est une fréquence optimale pour le bon déroulement du projet.
+Cela laisse le temps au client de réfléchir de son côté aux différentes envies qui lui parvienne, questions à poser à l'équipe, retour sur le travail déjà effectué...
 
 2. Compte-rendu de tous les contacts avec le client
  
