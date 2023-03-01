@@ -28,7 +28,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 8. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
 9. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
 10. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil  
-Etudiant responsable : Victor
+**Etudiant responsable : Victor**
 11. En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
 12. En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
 13. En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
