@@ -18,8 +18,8 @@ Il y aura aussi un descriptif du matériel utilisé afin que chacun puisse avoir
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Nodejs ( +express ) et MariaDB
+* Frontend : VueJs et Bootsrap
 * ... 
 
 ## Site du projet
