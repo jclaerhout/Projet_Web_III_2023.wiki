@@ -51,6 +51,7 @@ _[claire et complète + comment il se débrouille actuellement]_
 
 3. Solution imaginée avec le client 
 
+Création d'une application web destiné à la photographie axé sur le professionnalisme. 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
 4. Objectif / valeur ajoutée du projet pour le client 
@@ -64,6 +65,7 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 
 6. Alternatives existantes
  
+Notre application se rapproche de Pinterest et Instagram mais se veut innovante de part son professionnalisme.
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 7. Objectifs long terme de ce projet 
