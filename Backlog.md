@@ -33,9 +33,48 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 </details>
 
 ***
-2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
-3. En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
-4. En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
+### **US 2 : Navigation**  -- attribution
+- En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin d'accéder aux pages qui m'intéressent
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 3 : Visualisation du footer**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
+### **US 4 : Création de profil**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
+
+<details><summary>Détails</summary>
+
+<p>
+
+<ins>Description</ins> :
+
+</p>
+
+</details>
+
+***
 5. En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
 6. En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
 ***
