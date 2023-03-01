@@ -87,8 +87,8 @@ blablabla
 </p>
 
 </details>  
-***  
 
+***
 1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
 2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
 3. En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
