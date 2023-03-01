@@ -69,8 +69,8 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 <ins>Exemple de résultat attendu</ins> :  
 
- <p align="center">
-   <img align="center" src="">
+ <p>
+   <img src="https://github.com/jclaerhout/Projet_Web_III_2023/blob/main/ImgWiki/US7.png?raw=true">
  <p/>
 
 </p>
