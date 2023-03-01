@@ -19,24 +19,25 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 
 1. En tant qu'utilisateur je souhaite accéder au site afin de voir la description du site
-2. En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
-3. En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
-4. En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
-5. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
-6. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
-7. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil
-8. En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
-9. En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
-10. En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
-11. En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
-12. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
-13. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher tous les utilisateurs qui proposent des services aux alentours d’un lieu donné afin d’avoir les services proches de moi ou de mon besoin
-14. En tant qu’utilisateur, je souhaite pouvoir rechercher des photos en fonction de filtres choisis afin de ne voir que les photos qui m’intéressent
-15. En tant qu’utilisateur connecté, je souhaite pouvoir contacter un autre utilisateur connecté afin de lui poser des questions d’ordre pratiques et commerciales
-16. En tant qu’administrateur, je souhaite que les photos qui sont postées sur le site soient vérifiées avant la mise en ligne afin que celles-ci respectent bien les conditions d’utilisation du site
-17. En tant qu’administrateur, je souhaite recevoir une notification des photos signalées afin de vérifier la photo
-18. En tant qu'utilisateur connecté je souhaite modifier les informations de mon profil afin de mettre à jour mes coordonnées, tarifs ou autre
-19. 
+2. En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin de d'accéder aux pages qui m'intéressent
+3. En tant qu’utilisateur non connecté, je souhaiterais avoir accès au Footer du site web afin d’avoir accès au sitemap 
+4. En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
+5. En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
+6. En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
+7. En tant qu’utilisateur connecté, je souhaiterais mettre en ligne des photos afin de compléter mon profil
+8. En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
+9. En tant qu’utilisateur connecté, je souhaiterais créer une ou plusieurs galeries photo afin de grouper des photos liées à un thème précis sur mon profil
+10. En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
+11. En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
+12. En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
+13. En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
+14. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
+15. En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher tous les utilisateurs qui proposent des services aux alentours d’un lieu donné afin d’avoir les services proches de moi ou de mon besoin
+16. En tant qu’utilisateur, je souhaite pouvoir rechercher des photos en fonction de filtres choisis afin de ne voir que les photos qui m’intéressent
+17. En tant qu’utilisateur connecté, je souhaite pouvoir contacter un autre utilisateur connecté afin de lui poser des questions d’ordre pratiques et commerciales
+18. En tant qu’administrateur, je souhaite que les photos qui sont postées sur le site soient vérifiées avant la mise en ligne afin que celles-ci respectent bien les conditions d’utilisation du site
+19. En tant qu’administrateur, je souhaite recevoir une notification des photos signalées afin de vérifier la photo
+20. En tant qu'utilisateur connecté je souhaite modifier les informations de mon profil afin de mettre à jour mes coordonnées, tarifs ou autre 
 
 [Pour rappel :
  
