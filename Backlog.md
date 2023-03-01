@@ -47,7 +47,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <p>
 
-<ins>Description</ins> :
+<ins>Description</ins> :  
 Pour un utilisateur, l’étape qui suit l’inscription sera d’ajouter des informations à son profil. Certaines seront requise et d’autres facultative. Il sera plus avantageux pour les utilisateurs de compléter leur profil au maximum pour le rendre plus attrayant aux yeux de potentiel clients.
 Cette fonctionnalité sera accéssible grace à un bouton qui sera situé sur la page du profil pérsonnel. Ce bouton redirigera vers un formulaire.
 La tâche pourra être réalisée en plus ou moins 3 heures.
@@ -67,6 +67,11 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
   * Matériel utilisé/favori  
   * Experience proféssionnel  
 
+<ins>Exemple de résultat attendu</ins> :  
+
+ <p align="center">
+   <img align="center" src="">
+ <p/>
 
 </p>
 
