@@ -25,9 +25,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-
-<ins>Description</ins> :
-
+<ins>Description</ins>
 </p>
 
 </details>
