@@ -110,15 +110,18 @@ Cette fonctionnalité sera accéssible grace à un bouton qui sera situé sur la
 La tâche pourra être réalisée en plus ou moins 3 heures.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
-	Requis :
-Nom + Prénom
-Date de naissance
-Facultatif : 
-Description personnel
-Sexe/genre
-Localisation
-Matériel utilisé/favori
-Experience proféssionnel
+
+ Requis :
+
+  *Nom + Prénom
+  *Date de naissance
+ Facultatif : 
+
+  *Description personnel
+  *Sexe/genre
+  *Localisation
+  *Matériel utilisé/favori
+  *Experience proféssionnel
 
 
 </p>
