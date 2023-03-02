@@ -56,7 +56,7 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 4. Objectif / valeur ajoutée du projet pour le client 
 
-Bénéficier d’un site de passionnés et professionnels de la photographie.
+Bénéficier d’une plateforme dédiée pour les passionnés et professionnels de la photographie.
 
 5. Contraintes 
 
