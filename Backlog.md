@@ -22,9 +22,11 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <details><summary>Détails</summary>
 
-<p>
-<ins>Description</ins>
-</p>
+<ins>Description</ins> : 
+ * A remplir
+
+<ins>Critères d'acceptations</ins> : 
+ * A remplir
 
 </details>
 
@@ -34,16 +36,12 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <details><summary>Détails</summary>
 
-<p>
-<ins>Description</ins> :
-</p>
+<ins>Description</ins> : 
+ * A remplir
 
-<p>
-<ins>Critères d'acceptation : </ins>
- * Créer une page d’inscription
- * Le formulaire d’inscription reprends les informations d’inscription de base (mail + mdp)
+<ins>Critères d'acceptations</ins> : 
+ * A remplir
 
-</>
 </details>
 
 ***
@@ -52,9 +50,11 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <details><summary>Détails</summary>
 
-<p>
-<ins>Description</ins> :
-</p>
+<ins>Description</ins> : 
+ * A remplir
+
+<ins>Critères d'acceptations</ins> : 
+ * A remplir
 
 </details>
 
@@ -64,9 +64,13 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <details><summary>Détails</summary>
 
-<p>
 <ins>Description</ins> :
-</p>
+  * A remplir
+
+<ins>Critères d'acceptations</ins> :  
+  * Créer une page d’inscription
+  * Le formulaire d’inscription reprends les informations d’inscription de base (mail + mdp)
+
 
 </details>
 
@@ -77,8 +81,12 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <p>
-<ins>Description</ins> :
+<ins>Description</ins> : 
 </p>
+
+Critères d'acceptation : 
+  * Créer une page de connexion
+  * Le formulaire de connexion reprends les champs de connexion de base (mail + mdp)
 
 </details>
 
