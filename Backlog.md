@@ -181,7 +181,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 <ins>Description</ins> :
 L'utilisateur connecté, lorsqu'il clique sur une photo à la possibilité de la supprimer du site internet. Il le fera via un bouton "supprimer" qui se trouve à coté de la photo.
 
-###Critères d'acceptation : 
+### Critères d'acceptation : 
 - Bouton "supprimer" cliquable
 - Lorsque l'utilisateur clique sur le bouton la photo est supprimée de l'affichage sur le site ainsi que dans la base de donnée
 - Le bouton n'est pas visible pour un utilisateur qui n'est pas propriétaire de la photo
