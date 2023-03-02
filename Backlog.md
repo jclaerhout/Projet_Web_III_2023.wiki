@@ -8,6 +8,8 @@
 
 * Personne lambda : un utilisateur qui utilise le site web sans convictions. Cette personne navigue sur le site pour simplement découvrir des photos. 
 
+* Utilisateur malveillant : cet utlisateur utilise la plateforme pour réutiliser et exploiter les photos à des fins malicieuses.
+
 
 # Liste des utilisateurs
 
