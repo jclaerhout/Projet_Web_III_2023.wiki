@@ -188,6 +188,9 @@ Critères d'acceptation :
 - Le bouton n'est pas visible pour un utilisateur non connecté
 - Un message de confirmation apparait lorsque l'utilisateur clique sur le bouton
 
+Maquette : 
+![image](https://user-images.githubusercontent.com/75579209/222393008-bbea8f64-e1db-43f0-b086-95a62b239f35.png)
+
 
 </p>
 
