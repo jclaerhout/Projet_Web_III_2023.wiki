@@ -40,8 +40,8 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <p>
 <ins>Critères d'acceptation : </ins>
- *  Créer une page d’inscription
- *  Le formulaire d’inscription reprends les informations d’inscription de base (mail + mdp)
+ * Créer une page d’inscription
+ * Le formulaire d’inscription reprends les informations d’inscription de base (mail + mdp)
 
 </>
 </details>
