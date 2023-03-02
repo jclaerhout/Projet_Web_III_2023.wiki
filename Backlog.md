@@ -1,3 +1,14 @@
+# Liste des personas
+
+* Photographe professionnel : l'utilisateur a un besoin commercial sur le site. Il utilise le site web comme vitrine de ses projets et met en avant son travail.
+
+* Personne à la recherche de photographe : l'utilisateur utilise le site web afin de trouver un professionnel qui pourra répondre à son besoin.
+
+* Personne passionnée : l'utilisateur utilise la plateforme afin de partager ses photos personnelles. Mais aussi pour suivre des amis ou professionnel du milieu.
+
+* Personne lambda : un utilisateur qui utilise le site web sans convictions. Cette personne navigue sur le site pour simplement découvrir des photos. 
+
+
 # Liste des utilisateurs
 
 * Administrateur : Gestion des utilisateurs et de ce qui est posté sur le site 
