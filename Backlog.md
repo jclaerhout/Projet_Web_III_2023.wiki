@@ -29,7 +29,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 </details>
 
 ***
-### **US 2 : Navigation**  -- attribution
+### **US 2 : Navigation**  -- Victor
 - En tant qu'utilisateur non connecté je souhaite pouvoir naviguer sur le site afin d'accéder aux pages qui m'intéressent
 
 <details><summary>Détails</summary>
@@ -38,10 +38,16 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <ins>Description</ins> :
 </p>
 
+<p>
+<ins>Critères d'acceptation : </ins>
+ *  Créer une page d’inscription
+ *  Le formulaire d’inscription reprends les informations d’inscription de base (mail + mdp)
+
+</>
 </details>
 
 ***
-### **US 3 : Visualisation du footer**  -- attribution
+### **US 3 : Footer**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
 
 <details><summary>Détails</summary>
