@@ -1,7 +1,5 @@
 # Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
 * Administrateur : Gestion des utilisateurs et de ce qui est posté sur le site 
 
 * Utilisateur connecté : Utilisateur qui a donné ses coordonnées et qui peut poster des photos et interagir avec les autres utilisateurs
@@ -188,13 +186,16 @@ Critères d'acceptation :
 
 <p>
 
-<ins>Description</ins> :
-L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bouton  mettre en ligne des photos sur son profil personnel qui seront visibles par d’autres utilisateurs en dessous de ses informations personnelles.
-
-Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
+<ins>Description</ins> :  
+Une fois que l’utilisateur a mis en ligne ses photos personnelles, il pourra avoir la possibilité de répertorier celles-ci dans différentes galeries. Ces galeries seront affichées sur la page profil de l’utilisateur, nommées au travers un titre et une image.  
+Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus des photos utilisateurs, au même endroit où l’aperçu des différentes galeries de l’utilisateur sera présent. 
 
  Critères d’acceptations:
-  * blablba  
+ *  Un bouton ‘+’ est présent au dessus des photos utilisateurs sur la page profil
+ *  Lors du clic d’ajout, l’utilisateur peut encoder le nom de la galerie et un tag décrivant le sujet de la galerie
+ *  Une fois les informations ajoutés,  un bouton pour confirmer l’ajout de la galerie
+ *  La galerie est désormais présente et affichée sur le profil utilisateur
+
 
  Poid de l’US:
   ~10 heures
