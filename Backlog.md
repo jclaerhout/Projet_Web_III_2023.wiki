@@ -206,20 +206,9 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 
 </details>
 
-***
-### **US 11 : Ajout de photo sur mon profil**  -- attribution
-- En tant qu'utilisateur connecté je souhaite pouvoir ajouter des photos sur mon profil afin de partager mon travail
-
-<details><summary>Détails</summary>
-
-<p>
-<ins>Description</ins> :
-</p>
-
-</details>
 
 ***
-### **US 12 : Suivi de profil**  -- attribution
+### **US 11 : Suivi de profil**  -- attribution
 - En tant qu’utilisateur connecté, je souhaiterais suivre un profil utilisateur afin d’avoir accès au contenu de ce profil
 
 <details><summary>Détails</summary>
@@ -231,7 +220,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 13 : Aperçu du site**  -- attribution
+### **US 12 : Aperçu du site**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaite voir les photos des personnes suivies afin de me forger un avis
 
 <details><summary>Détails</summary>
@@ -243,7 +232,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 14 : Recherche d'utilisateur**  -- attribution
+### **US 13 : Recherche d'utilisateur**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
 
 <details><summary>Détails</summary>
@@ -255,7 +244,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 15 : Recherche d'utilisateur à proximité**  -- attribution
+### **US 14 : Recherche d'utilisateur à proximité**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher tous les utilisateurs qui proposent des services aux alentours d’un lieu donné afin d’avoir les services proches de moi ou de mon besoin
 
 <details><summary>Détails</summary>
@@ -267,7 +256,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 16 : Recherches de photos avec filtres**  -- attribution
+### **US 15 : Recherches de photos avec filtres**  -- attribution
 - En tant qu’utilisateur, je souhaite pouvoir rechercher des photos en fonction de filtres choisis afin de ne voir que les photos qui m’intéressent
 
 <details><summary>Détails</summary>
@@ -279,7 +268,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 17 : Contact entre utilisateurs**  -- attribution
+### **US 16 : Contact entre utilisateurs**  -- attribution
 - En tant qu’utilisateur connecté, je souhaite pouvoir contacter un autre utilisateur connecté afin de lui poser des questions d’ordre pratiques et commerciales
 
 <details><summary>Détails</summary>
@@ -291,7 +280,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 18 : Modération de publication**  -- attribution
+### **US 17 : Modération de publication**  -- attribution
 - En tant qu’administrateur, je souhaite que les photos qui sont postées sur le site soient vérifiées avant la mise en ligne afin que celles-ci respectent bien les conditions d’utilisation du site
 
 <details><summary>Détails</summary>
@@ -303,7 +292,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 19 : Vérification de signalement**  -- attribution
+### **US 18 : Vérification de signalement**  -- attribution
 - En tant qu’administrateur, je souhaite recevoir une notification des photos signalées afin de vérifier la photo
 
 <details><summary>Détails</summary>
@@ -315,7 +304,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 20 : Mise à jour du profil utilisateur**  -- attribution
+### **US 19 : Mise à jour du profil utilisateur**  -- attribution
 - En tant qu'utilisateur connecté je souhaite modifier les informations de mon profil afin de mettre à jour mes coordonnées, tarifs ou autre 
 
 <details><summary>Détails</summary>
