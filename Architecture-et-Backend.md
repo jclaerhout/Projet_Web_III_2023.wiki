@@ -1,11 +1,17 @@
 # Architecture 
 
 **Schéma représentant l'architecture de l'application Web**  
+
 ![Architecture du projet](https://user-images.githubusercontent.com/49154360/223783861-db1212a2-cc36-40d8-a315-8893733ede87.png)
 
 
-**Explication textuelle du schéma**
+**Explication textuelle du schéma**  
 
+Lorsqu'un utilisateur interagit avec l'application Vue.js, celle-ci envoie des requêtes HTTP vers le backend Node.js. Ces requêtes sont traitées par le serveur Express, qui utilise le pilote Node.js MariaDB pour accéder à la base de données MariaDB et exécuter des requêtes SQL.
+
+Le serveur Express peut avoir des middlewares pour effectuer des opérations telles que la validation de données, la vérification d'authentification, etc.
+
+Lorsque le serveur Express a terminé de traiter la requête, il renvoie une réponse HTTP au client, qui peut inclure des données au format JSON, XML ou tout autre format pris en charge par le client. Le client utilise ensuite ces données pour mettre à jour l'interface utilisateur.
 
 # Backend
 
@@ -41,17 +47,17 @@ _Sources:_ https://rubyonrails.org/, https://www.djangoproject.com/
 
 4. Fonctionnement  du backend
 
-* Réception de la requête: Lorsqu'une requête est envoyée par le client (par exemple, en cliquant sur un bouton ou en soumettant un formulaire), le serveur la reçoit.  
+    * Réception de la requête: Lorsqu'une requête est envoyée par le client (par exemple, en cliquant sur un bouton ou en soumettant un formulaire), le serveur la reçoit.  
 
-* Routage: Le routeur Express traite la requête et la compare à la liste des routes définies dans l'application. Si une route correspond à la requête, Express exécute la fonction associée à cette route.  
+    * Routage: Le routeur Express traite la requête et la compare à la liste des routes définies dans l'application. Si une route correspond à la requête, Express exécute la fonction associée à cette route.  
 
-* Traitement de la requête: La fonction peut effectuer différentes opérations, telles que la récupération de données à partir de la base de données, la validation de la saisie de l'utilisateur, etc.  
+    * Traitement de la requête: La fonction peut effectuer différentes opérations, telles que la récupération de données à partir de la base de données, la validation de la saisie de l'utilisateur, etc.  
 
-* Interaction avec la base de données: Si la fonction nécessite des données à partir de la base de données, elle envoie une requête à MariaDB pour récupérer ces données. MariaDB renvoie ensuite les données à l'application.  
+    * Interaction avec la base de données: Si la fonction nécessite des données à partir de la base de données, elle envoie une requête à MariaDB pour récupérer ces données. MariaDB renvoie ensuite les données à l'application.  
 
-* Traitement de la réponse: Une fois que toutes les opérations nécessaires sont effectuées, l'application construit une réponse en utilisant les données et envoie la réponse au client.
+    * Traitement de la réponse: Une fois que toutes les opérations nécessaires sont effectuées, l'application construit une réponse en utilisant les données et envoie la réponse au client.
 
-* Réponse: Le client reçoit la réponse et peut afficher les données à l'utilisateur.
+    * Réponse: Le client reçoit la réponse et peut afficher les données à l'utilisateur.
 
 # Base de données 
 
