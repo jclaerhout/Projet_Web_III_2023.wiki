@@ -45,9 +45,19 @@ _Sources:_ https://rubyonrails.org/, https://www.djangoproject.com/
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-4. Fonctionnement
+4. Fonctionnement  du backend
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+* Réception de la requête: Lorsqu'une requête est envoyée par le client (par exemple, en cliquant sur un bouton ou en soumettant un formulaire), le serveur la reçoit.  
+
+* Routage: Le routeur Express traite la requête et la compare à la liste des routes définies dans l'application. Si une route correspond à la requête, Express exécute la fonction associée à cette route.  
+
+* Traitement de la requête: La fonction peut effectuer différentes opérations, telles que la récupération de données à partir de la base de données, la validation de la saisie de l'utilisateur, etc.  
+
+* Interaction avec la base de données: Si la fonction nécessite des données à partir de la base de données, elle envoie une requête à MariaDB pour récupérer ces données. MariaDB renvoie ensuite les données à l'application.  
+
+* Traitement de la réponse: Une fois que toutes les opérations nécessaires sont effectuées, l'application construit une réponse en utilisant les données et envoie la réponse au client.
+
+* Réponse: Le client reçoit la réponse et peut afficher les données à l'utilisateur.
 
 # Base de données 
 
