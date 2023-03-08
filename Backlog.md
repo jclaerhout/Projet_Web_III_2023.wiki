@@ -181,7 +181,13 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
  Poid de l’US:
   ~10 heures
 
+* Bouton pour upload
 
+![Capture d’écran 2023-03-08 173301](https://user-images.githubusercontent.com/115147258/223773485-6240d64f-3864-454d-ac69-d3c9b67491b8.png)
+
+* POP UP Demande de l'image
+
+![Capture d’écran 2023-03-08 173337](https://user-images.githubusercontent.com/115147258/223773449-0fca21a3-4611-41fc-a1a4-89a352d6decf.png)
 
 </p>
 
