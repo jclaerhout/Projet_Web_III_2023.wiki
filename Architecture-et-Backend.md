@@ -74,3 +74,15 @@ _Source:_ https://mariadb.org/
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+![image](https://user-images.githubusercontent.com/75579209/223769431-ceb9b038-20ea-406c-b260-3c7641743429.png)
+
+## Tables
+
+* User : une par utilisateur avec ses informations générales
+* Pictures : une par image posté sur le site et liée à l'utilisateur ainsi qu'aux filtres appliqués dessus
+* Comments : table des commentaires qui est liée à l'utilisateur ayant écrit le commentaire ainsi que la photo commentée
+* Filter_picture : table liant les filtres aux images, car il peut y en avoir plusieurs par images
+* Filter : table des filtres, avec le nom et la description
+* Likes : table liant l'utilisateur ayant fait un like et l'image likée
+* Follower : table pour les utilisateurs suivi, reprenant l'utilisateur ainsi que celui qu'il suit
