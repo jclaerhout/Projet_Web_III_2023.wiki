@@ -22,7 +22,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |--------------|------------------------|--------------------|
 |  12/02/2023  | Présentation du projet |                    |
 |  19/02/2023  |  Analyse des besoins   |                    |
-|  23/02/2023  |           /            |                    |
+|  26/02/2023  |   Analyse technique    |                    |
+|  05/02/2023  | Démonstration backend  |                    |
 
 
 # Description du Projet
