@@ -152,9 +152,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 <ins>Exemple de résultat attendu</ins> :  
 
- <p>
 ![US7](https://user-images.githubusercontent.com/49154360/223769041-f9e376c3-d4bb-4572-b467-c08552032771.png)
- <p/>
 
 Poid de l’US: ~8 heures
 </p>
