@@ -47,7 +47,6 @@ Cette plateforme présente  donc plusieurs fonctionnalités :
 
 Le client est un étudiant situé à Louvain-La-Neuve. Il présente une grande passion pour la photo, qu’il exerce sur son temps libre.   
 
-_[claire et complète + comment il se débrouille actuellement]_
 
 3. Solution imaginée avec le client 
 
