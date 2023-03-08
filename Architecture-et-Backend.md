@@ -24,7 +24,19 @@ De plus, en utilisant NodeJs avec Express, nous avons choisi un framework très 
 
 _Sources:_ https://nodejs.org/en/docs/, https://expressjs.com/fr/  
 
-2. Organisation du code
+**Comparaison avec Ruby et Django**
+
+_Ruby:_ Ruby on Rails est un framework web basé sur le langage de programmation Ruby. Il est connu pour sa simplicité et sa rapidité de développement, car il est livré avec de nombreux outils et bibliothèques pour simplifier la création d'applications web.  
+Cependant, comparé à Node.js/Express, Ruby on Rails est souvent considéré comme plus lent et plus gourmand en ressources. Cela peut être un problème si il faut gérer un grand volume de trafic oupour la création d'une application web qui nécessite beaucoup de traitement en temps réel.
+
+_Django:_ Un framework web basé sur Python. Comme Ruby on Rails et Express, Django suit une architecture MVC(Modèle/Vue/Contrôleur) et offre des outils et des bibliothèques pour faciliter la création d'applications web. Il est également connu pour sa rapidité et sa capacité à gérer un grand volume de trafic.  
+Cependant, comparé à Node.js/Express, Django peut être considéré comme plus restrictif en termes de personnalisation et de flexibilité. Il est également connu pour avoir une courbe d'apprentissage plus abrupte que Node.js/Express.  
+
+_Sources:_ https://rubyonrails.org/, https://www.djangoproject.com/
+
+2. Organisation du code  
+
+![image](https://user-images.githubusercontent.com/115146900/223697627-b0593b4d-ab32-4b37-9d72-426b941fe872.png)  
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
