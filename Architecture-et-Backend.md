@@ -3,16 +3,8 @@
 **Schéma représentant l'architecture de l'application Web**
 ![Screenshot from 2023-03-08 12-20-57](https://user-images.githubusercontent.com/49154360/223768137-0ab1b6f6-5ae6-41b8-b152-afcd2bce09dd.png?width=100&height=100)
 
-_[Explication textuelle du schéma]_
+**Explication textuelle du schéma**
 
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
 
 # Backend
 
