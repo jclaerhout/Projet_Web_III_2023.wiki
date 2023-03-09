@@ -214,6 +214,12 @@ L'utilisateur connecté, lorsqu'il clique sur une photo à la possibilité de la
 
 ![image](https://user-images.githubusercontent.com/75579209/222393008-bbea8f64-e1db-43f0-b086-95a62b239f35.png)
 
+### Tables de la db 
+
+La base de donnée va être utilisée en mode écriture et lecture. 
+Lecture pour afficher la photo sélectionnée avec sa description.
+Ecriture lorsque le bouton de suppression d'image est cliqué, la photo sera supprimée de la base de données.
+
 
 </p>
 
