@@ -20,7 +20,6 @@ Il y aura aussi un descriptif du matériel utilisé afin que chacun puisse avoir
 
 * Backend : Nodejs ( +express ) et MariaDB
 * Frontend : VueJs et Bootsrap
-* ... 
 
 ## Site du projet
 
