@@ -157,6 +157,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 * Tout les champs décrits ci-dessus sont complétable  
 * Bouton "compléter" pour sauvegarder les informations entrés
 * Message d'erreur en cas de nom complétions des champs requis  
+* Les informations entrés sont bien afficher sur le profil utilisateur  
 
 <ins>Exemple de résultat attendu</ins> :  
 
