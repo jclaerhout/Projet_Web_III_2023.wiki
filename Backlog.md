@@ -36,7 +36,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <ins>Description</ins> : 
- * A remplir
+ L'utilisateur non connecté, lorsqu'il arrive sur le site pourra voir une brève description du site ainsi que des photos affichées en "random".
 
 <ins>Critères d'acceptations</ins> : 
  * A remplir
@@ -50,7 +50,8 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <ins>Description</ins> : 
- * A remplir
+L'utilisateur peux cliquer sur le bouton "recherche" pour affiner le résultat des photos qui sont affichées.
+Il pourra voir les photos en rapport aux mots clés de sa recherche.
 
 <ins>Critères d'acceptations</ins> : 
  * A remplir
@@ -64,7 +65,7 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <ins>Description</ins> : 
- * A remplir
+L'utilisateur pourra voir en bas de page du site les informations générales ainsi que le logo. Le footer se retrouvera sur toutes les pages, pour les utilisateurs non connectés et les utilisateurs connectés.
 
 <ins>Critères d'acceptations</ins> : 
  * A remplir
@@ -78,7 +79,9 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 <details><summary>Détails</summary>
 
 <ins>Description</ins> :
-  * A remplir
+Un utilisateur non connecté pourra cliquer sur le bouton de connexion pour se créer un compte utilisateur afin de pouvoir interagir avec les autres utilisateurs et publier des photos.
+Le bouton de création de compte se trouve en haut à gauche du site et redirige vers la page de création de compte qui demandera le nom, prénom et adresse mail.
+Les autres informations pourront être ajoutées par la suite.
 
 <ins>Critères d'acceptations</ins> :  
   * Créer une page d’inscription
@@ -95,6 +98,9 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 <p>
 <ins>Description</ins> : 
+L'utilisateur non connecté  (mais qui a déjà un compte de créé) peut cliquer sur le bouton "connexion" afin de se connecter à son compte.
+Il sera redirigé vers la page de connexion qui lui demandera son adresse mail ainsi que son mot de passe personnel.
+Si les informations qu'il a rentré sont bonnes, il sera alors connecté à son compte.
 </p>
 
 Critères d'acceptation : 
@@ -111,6 +117,8 @@ Critères d'acceptation :
 
 <p>
 <ins>Description</ins> :
+L'utilisateur connecté, aura la possibilité de quitter son compte en cliquant sur le bouton de déconnexion en haut à gauche.
+Une fois qu'il a cliqué sur le bouton, il sera redirigé sur la page d'accueil du site.
 </p>
 
 </details>
