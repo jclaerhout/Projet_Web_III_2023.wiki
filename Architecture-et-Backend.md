@@ -76,8 +76,7 @@ _Source:_ https://mariadb.org/
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
-![image](https://user-images.githubusercontent.com/75579209/223769431-ceb9b038-20ea-406c-b260-3c7641743429.png)
-
+![image](https://user-images.githubusercontent.com/75579209/223978495-7055ceb5-1df8-48c2-990f-55bd876c6b86.png)
 ## Tables
 
 * User : une par utilisateur avec ses informations générales
