@@ -79,16 +79,20 @@ _Source:_ https://mariadb.org/
 ## Tables
 
 * User : une par utilisateur avec ses informations générales
-> User_id : l'id de l'utilisateur, unique à chaque compte
-> User_name : le nom de l'utilisateur
-> User_firstname : le prénom de l'utilisateur
-> User_email : l'adresse mail de l'utilisateur
-> User_location : l'emplacement de l'utilisateur, ce n'est pas un emplacement en temps réel
-> User_level : le "niveau" de l'utilisateur, si c'est un photographe professionnel ou amateur
-> User_role : le rôle de l'utilisateur, un booléen pour savoir si l'utilisateur est admin ou pas
-* Pictures : une par image posté sur le site et liée à l'utilisateur ainsi qu'aux filtres appliqués dessus
-* Comments : table des commentaires qui est liée à l'utilisateur ayant écrit le commentaire ainsi que la photo commentée
-* Filter_picture : table liant les filtres aux images, car il peut y en avoir plusieurs par images
-* Filter : table des filtres, avec le nom et la description
-* Likes : table liant l'utilisateur ayant fait un like et l'image likée
-* Follower : table pour les utilisateurs suivi, reprenant l'utilisateur ainsi que celui qu'il suit
+> User_id : l'id de l'utilisateur, unique à chaque compte  
+> User_name : le nom de l'utilisateur  
+> User_firstname : le prénom de l'utilisateur  
+> User_email : l'adresse mail de l'utilisateur  
+> User_location : l'emplacement de l'utilisateur, ce n'est pas un emplacement en temps réel  
+> User_level : le "niveau" de l'utilisateur, si c'est un photographe professionnel ou amateur  
+> User_role : le rôle de l'utilisateur, un booléen pour savoir si l'utilisateur est admin ou pas  
+* Pictures : une par image posté sur le site et liée à l'utilisateur ainsi qu'aux filtres appliqués dessus  
+> Pictures_id : l'id de l'image, unique à chaque image  
+> User_id : l'id de l'utilisateur qui a posté la photo  
+> Picture_link : le lien de l'image pour la retrouver sur le serveur  
+> Picture_description : Description de l'image faite par l'utilisateur  
+* Comments : table des commentaires qui est liée à l'utilisateur ayant écrit le commentaire ainsi que la photo commentée  
+* Filter_picture : table liant les filtres aux images, car il peut y en avoir plusieurs par images  
+* Filter : table des filtres, avec le nom et la description  
+* Likes : table liant l'utilisateur ayant fait un like et l'image likée  
+* Follower : table pour les utilisateurs suivi, reprenant l'utilisateur ainsi que celui qu'il suit  
