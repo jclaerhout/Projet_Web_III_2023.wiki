@@ -4,6 +4,8 @@
 
 ![Architecture du projet](https://user-images.githubusercontent.com/49154360/223783861-db1212a2-cc36-40d8-a315-8893733ede87.png)
 
+* Ajouter service externes comme unsplash, google maps
+* Ajouter la norme HTTPS
 
 **Explication textuelle du schéma**  
 
