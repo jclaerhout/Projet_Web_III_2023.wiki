@@ -7,7 +7,7 @@
 
 > Avantages:
 
-* Facilité d'apprentissage et d'utilisation: comparé à d'autres frameworks, VueJs est plus facile à apprendre car il est plus simple.  
+* Facilité d'apprentissage et d'utilisation: comparé à d'autres frameworks, VueJs est plus facile à apprendre car il utilise javascript.  
 * Flexibilité: VueJs est très flexible et est utilisable de différentes manières. On peut l'intégrer dans une application existante ou construire une application complète à partir de zéro.  
 * Hautes performances: très performant grâce à sa technique de virtual DOM qui optimise le temps de rendu. Grâce à cela, l'expérience utilisateur est rapide et fluide.  
 * Documentation complète: La documentation de VueJs est très complète et compréhensible.  
