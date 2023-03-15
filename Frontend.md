@@ -1,9 +1,33 @@
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**Vue.js**
 
-1. Justification du choix du framework JS
+1. Justification du choix du framework JS  
+
+> Avantages:
+
+* Facilité d'apprentissage et d'utilisation: comparé à d'autres frameworks, VueJs est plus facile à apprendre car il est plus simple.  
+* Flexibilité: VueJs est très flexible et est utilisable de différentes manières. On peut l'intégrer dans une application existante ou construire une application complète à partir de zéro.  
+* Hautes performances: très performant grâce à sa technique de virtual DOM qui optimise le temps de rendu. Grâce à cela, l'expérience utilisateur est rapide et fluide.  
+* Documentation complète: La documentation de VueJs est très complète et compréhensible.  
+* Grande communauté de développeurs : beaucoup de développeurs partagent leur expérience en ligne.  
+
+> Inconvénients:
+
+* Taille de la bibliothèque: la bibliothèque de base est petite, mais elle peut devenir très grande si on ajoute des modules supplémentaires. Les temps de chargement de l'application peuvent devenir assez longs.  
+* Migration difficile: Si on désire intégrer Vue.js à une application existante, cela peut être difficile. Il faudra surement réécrire une grosse partie du code.  
+* Manque de support pour les grandes entreprises: comparé à React et Angular, VueJs n'a pas encore le même niveau de support pour les grandes entreprises.  
+* Trop de flexibilité: la flexibilité de Vue.js est un avantage mais elle peut également devenir un inconvénient dans le côté maintenance et collaboration avec d'autres développeurs.  
+
+> Comparaison avec Angular et React:
+
+* **Angular:** est un framework développé par Google qui est plus lourd et plus complexe que Vue.js. Il a des fonctionnalités avancées pour créer des applications web très élaboré. Il est plus compliqué à apprendre que Vue.js. Une de ses caractéristiques principale est qu'il utilise TypeScript, ce qui nécessite une phase d'adaptation supplémentaire quand on ne l'a jamais utilisé.
+
+* **React:** est un framework populaire développé par Facebook. Il se rapproche de Vue.js pour son côté simple et flexible, mais il est plus axé sur les performances et est souvent utilisé pour les grandes applications web. Il utilise une syntaxe différente de celle de Vue.js, basée sur la programmation déclarative, qui peut être difficile à comprendre au début. Il est réputé pour ses performances élevées.
+
+Pour conclure, Vue.js est plus simple à apprendre et à utiliser qu'Angular, mais offre moins de fonctionnalités avancées. Il est similaire à React, en ce qui concerne la simplicité et la flexibilité.
+Mais, il met un accent sur la création d'applications de taille moyenne, tandis que React est plus adapté aux grandes applications nécssitant de grosses performances. Vue.js est donc plus adapté à notre projet.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
