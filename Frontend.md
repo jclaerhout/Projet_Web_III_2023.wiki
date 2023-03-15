@@ -37,15 +37,19 @@ Mais, il met un accent sur la création d'applications de taille moyenne, tandis
 Pour la mise en page de notre frontend, nous avons opté d'utiliser le framework CSS [Vuetify](https://vuetifyjs.com/en/).  
 Le choix d'utiliser ce framework CSS se justifie d'abord par un gain de temps considérable dans la phase de développement frontend. Cela nous évite aussi de devoir prendre en compte le côté responsive des éléments et pages du site. 
 
-Vuetify pour ce projet en raison de sa facilité d'intégration avec Vue.js, de ses nombreux composants prêts à l'emploi et de sa communauté active. 
 
 > Avantages:
 * Vuetify est basé sur Vue.js, cela signifie que Vuetify est facile à intégrer avec des applications Vue.js existantes, ou pour les nouveaux projets qui ont besoin d'un front-end robuste.
 
-* Vuetify offre un grand nombre de composants préconçus, ce qui facilite grandement la création d'une interface utilisateur cohérente. Ces éléments répondent également aux normes [WCAG](https://www.w3.org/TR/WCAG21/) concernant l'accessibilitée.
+* Vuetify offre un grand nombre de composants préconçus, ce qui facilite grandement la création d'une interface utilisateur cohérente. Ces éléments répondent également aux normes [WCAG](https://www.w3.org/TR/WCAG21/) concernant l'accessibilité.
+
+* Vuetify est open-source et dispose d'une communauté active,le framework est également mis à jour régulièrement.
+
 
 > Inconvénients:
+* L'importation du framework dans le projet peut affecter les performances de l'application car assez lourd à installer. Cela peut être contournable en décidant d'importer uniquement les composants utiles.
 
+* Une courbe d'apprentissage est à prendre en compte dans lors de la prise en main du framework.
 
 ### 3. Organisation du code
 
