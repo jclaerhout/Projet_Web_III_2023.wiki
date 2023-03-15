@@ -27,7 +27,9 @@
 * **React:** est un framework populaire développé par Facebook. Il se rapproche de Vue.js pour son côté simple et flexible, mais il est plus axé sur les performances et est souvent utilisé pour les grandes applications web. Il utilise une syntaxe différente de celle de Vue.js, basée sur la programmation déclarative, qui peut être difficile à comprendre au début. Il est réputé pour ses performances élevées.
 
 Pour conclure, Vue.js est plus simple à apprendre et à utiliser qu'Angular, mais offre moins de fonctionnalités avancées. Il est similaire à React, en ce qui concerne la simplicité et la flexibilité.
-Mais, il met un accent sur la création d'applications de taille moyenne, tandis que React est plus adapté aux grandes applications nécssitant de grosses performances. Vue.js est donc plus adapté à notre projet.
+Mais, il met un accent sur la création d'applications de taille moyenne, tandis que React est plus adapté aux grandes applications nécssitant de grosses performances. Vue.js est donc plus adapté à notre projet.  
+
+_Sources:_ https://medium.com/swlh/vue-vs-react-vs-angular-what-framework-would-you-choose-5d77a3680b0d, https://www.sitepoint.com/vue-vs-react/, https://www.sitepoint.com/react-vs-angular/  
 
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 **Vuetify**
