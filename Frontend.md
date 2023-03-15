@@ -3,7 +3,7 @@
 
 **Vue.js**
 
-1. Justification du choix du framework JS  
+### 1. Justification du choix du framework JS  
 
 > Avantages:
 
@@ -29,16 +29,32 @@
 Pour conclure, Vue.js est plus simple à apprendre et à utiliser qu'Angular, mais offre moins de fonctionnalités avancées. Il est similaire à React, en ce qui concerne la simplicité et la flexibilité.
 Mais, il met un accent sur la création d'applications de taille moyenne, tandis que React est plus adapté aux grandes applications nécssitant de grosses performances. Vue.js est donc plus adapté à notre projet.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+**Vuetify**
 
-3. Organisation du code
+1. Justification du choix 
+
+Pour la mise en page de notre frontend, nous avons opté d'utiliser le framework CSS [Vuetify](https://vuetifyjs.com/en/).  
+Le choix d'utiliser ce framework CSS se justifie d'abord par un gain de temps considérable dans la phase de développement frontend. Cela nous évite aussi de devoir prendre en compte le côté responsive des éléments et pages du site. 
+
+Vuetify pour ce projet en raison de sa facilité d'intégration avec Vue.js, de ses nombreux composants prêts à l'emploi et de sa communauté active. 
+
+> Avantages:
+* Vuetify est basé sur Vue.js, cela signifie que Vuetify est facile à intégrer avec des applications Vue.js existantes, ou pour les nouveaux projets qui ont besoin d'un front-end robuste.
+
+* Vuetify offre un grand nombre de composants préconçus, ce qui facilite grandement la création d'une interface utilisateur cohérente. Ces éléments répondent également aux normes [WCAG](https://www.w3.org/TR/WCAG21/) concernant l'accessibilitée.
+
+> Inconvénients:
+
+
+### 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-4. Apparence
+### 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-5.  Fonctionnement
+### 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
