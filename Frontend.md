@@ -53,7 +53,15 @@ Le choix d'utiliser ce framework CSS se justifie d'abord par un gain de temps co
 
 ### 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+Notre projet VueJS se décompose de la manière suivante : 
+ * `assets` : Ce dossier contient des ressources statiques telles que des images, des fichiers de polices, des fichiers CSS globaux, etc.
+ * `components` : Ce dossier contient des composants VueJS réutilisables qui peuvent être utilisés à plusieurs endroits dans l'application.
+ * `router` : Ce dossier contient le fichier index.js qui configure le router de l'application VueJS.
+ * `store` : Ce dossier contient le store Vuex qui sert à la gestion des différents états et données de l'application.
+ * `views` : Ce dossier contient les fichiers des pages VueJS de l'application. Chaque page est chargée via le router de l'application.
+ * `App.vue` : Ce fichier est le composant racine de l'application VueJS qui contient le code HTML/CSS global pour l'application.
+ * `main.js` : Ce fichier est le point d'entrée de l'application VueJS et contient le code JavaScript nécessaire pour initialiser l'application VueJS.
+
 
 ### 4. Apparence
 
