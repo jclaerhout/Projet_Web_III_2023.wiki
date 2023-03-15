@@ -159,6 +159,23 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 * Message d'erreur en cas de nom complétions des champs requis  
 * Les informations entrés sont bien afficher sur le profil utilisateur  
 
+<ins>Dépendances techniques</ins> :  
+
+**Prérequis**:  Avoir créer un compte utilisateur et y être connecté.  
+**Endpoints API**:  
+
+* Récupérer les informations du profil de l'utilisateur connecté : GET /utilisateur/{id_utilisateur}/profil  
+* Mettre à jour les informations du profil de l'utilisateur connecté : PUT /utilisateur/{id_utilisateur}/profil  
+
+**Table de la DB**:  
+
+
+
+**Librairies utilisées**:  
+
+* Component Text Field du framework Vuetify qui permet l'implémentation de tout les champs sur l'image ci-dessous. 
+* Component 'date-picker' du framework Vuetify pour le champ d'entré de date de naissance.  
+
 <ins>Exemple de résultat attendu</ins> :  
 
 ![US7](https://user-images.githubusercontent.com/49154360/223769041-f9e376c3-d4bb-4572-b467-c08552032771.png)
