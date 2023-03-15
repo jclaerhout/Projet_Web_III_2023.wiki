@@ -245,15 +245,15 @@ Ecriture lorsque le bouton de suppression d'image est cliqué, la photo sera sup
 Une fois que l’utilisateur a mis en ligne ses photos personnelles, il pourra avoir la possibilité de répertorier celles-ci dans différentes galeries. Ces galeries seront affichées sur la page profil de l’utilisateur, nommées au travers d'un titre et d'une image.  
 Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus des photos utilisateurs, au même endroit où l’aperçu des différentes galeries de l’utilisateur sera présent. 
 
- Critères d’acceptations:
+<ins>Critères d’acceptations</ins>:
  *  Un bouton ‘+’ est présent au dessus des photos utilisateurs sur la page profil
  *  Lors du clic d’ajout, l’utilisateur peut encoder le nom de la galerie et un tag décrivant le sujet de la galerie
  *  Une fois les informations ajoutées,  les photos du compte utilisateur connecté apparaissent afin d'être sélectionnée ou non
  *  Un bouton 'OK' est présent afin de clôturer la procédure d'ajout
  *  La galerie est désormais présente et affichée sur le profil utilisateur
 
-
- Poid de l’US:
+<ins>Dépendances API</ins>
+ <ins>Poid de l’US</ins>:
   ~10 heures
 
 
