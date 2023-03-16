@@ -18,12 +18,11 @@ Cela laisse le temps au client de réfléchir de son côté aux différentes env
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés      | Feedback du client |
-|--------------|------------------------|--------------------|
-|  12/02/2023  | Présentation du projet |                    |
-|  19/02/2023  |  Analyse des besoins   |                    |
-|  26/02/2023  |   Analyse technique    |                    |
-|  05/02/2023  | Démonstration backend  |                    |
+| Date         | Eléments discutés                           | Feedback du client |
+|--------------|---------------------------------------------|--------------------|
+|  12/02/2023  | Présentation du projet                      |         OK         |
+|  26/02/2023  | Analyse des besoins et analyse technique    |         OK         |
+|  12/03/2023  | Présentation des bases du frontend          |         OK         |
 
 
 # Description du Projet
