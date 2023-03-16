@@ -53,7 +53,9 @@ Le choix d'utiliser ce framework CSS se justifie d'abord par un gain de temps co
 
 * Une courbe d'apprentissage est à prendre en compte dans lors de la prise en main du framework.
 
-### 3. Organisation du code
+### 3. Organisation du code  
+
+![File tree frontend](https://user-images.githubusercontent.com/115146900/225555121-83888b15-73cd-4e7e-bb06-15e09d5b9286.png)
 
 Notre projet VueJS se décompose de la manière suivante : 
  * `assets` : Ce dossier contient des ressources statiques telles que des images, des fichiers de polices, des fichiers CSS globaux, etc.
@@ -67,7 +69,23 @@ Notre projet VueJS se décompose de la manière suivante :
 
 ### 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]  
+
+* Screenshot du 16 mars 2023  
+
+***
+
+**Page d'accueill**  
+
+![Accueill](https://user-images.githubusercontent.com/115146900/225556058-96ad9ff1-c5be-4ab8-9aee-83a355e64c9b.png)  
+
+***
+
+**Page d'inscription**  
+
+![Inscription](https://user-images.githubusercontent.com/115146900/225556157-d91225ca-ce84-45c3-bbae-5905ab441a43.png)  
+
+***
 
 ### 5.  Fonctionnement
 
