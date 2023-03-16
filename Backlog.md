@@ -173,8 +173,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 La base de données va être utilisée en mode écriture seulement dans un premier cas et en mode lecture-écriture dans un second cas:  
 
 1. Lorsque qu'aucune information n'existe pour le compte utilisateur connecté, les donnés rentrés seront simplement écrites dans la base de données.  
-2. Lorsque des informations ont déjà été entrées dans la base de données mais pas la totalité. L'utilisateur souhaite donc continuer la complétion de son profil. La base de données sera donc utilisée en écriture pour afficher les informations rentrées auparavant et ensuite, 
-elle sera utilisée en écriture pour les nouvelles informations entrées.  
+2. Lorsque des informations ont déjà été entrées dans la base de données mais pas la totalité. L'utilisateur souhaite donc continuer la complétion de son profil. La base de données sera donc utilisée en lecture pour afficher les informations rentrées auparavant et ensuite en écriture pour ajouter les nouvelles informations entrées.  
 
 **Librairies utilisées**:  
 
