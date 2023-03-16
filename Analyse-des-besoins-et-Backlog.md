@@ -9,8 +9,8 @@ Il exerce sa passion principalement durant son temps libre et surtout lorsqu'il 
 
 1. Organisation des interactions avec le client
 
-Nous avons convenu avec notre client qu'il était bon de faire une réunion hebdomadaire.
-En effet, nous trouvons qu'une réunion par semaine est une fréquence optimale pour le bon déroulement du projet.
+Nous avons convenu avec notre client qu'il était bon de faire une réunion bimensuelle.
+En effet, nous trouvons qu'une réunion toutes les deux semaines est une fréquence optimale pour le bon déroulement du projet.
 Cela laisse le temps au client de réfléchir de son côté aux différentes envies qui lui parvienne, questions à poser à l'équipe, retour sur le travail déjà effectué...
 
 2. Compte-rendu de tous les contacts avec le client
