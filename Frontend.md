@@ -51,7 +51,9 @@ Le choix d'utiliser ce framework CSS se justifie d'abord par un gain de temps co
 > Inconvénients:
 * L'importation du framework dans le projet peut affecter les performances de l'application car assez lourd à installer. Cela peut être contournable en décidant d'importer uniquement les composants utiles.
 
-* Une courbe d'apprentissage est à prendre en compte dans lors de la prise en main du framework.
+* Une courbe d'apprentissage est à prendre en compte dans lors de la prise en main du framework.  
+
+_Source_ : https://vuetifyjs.com/en/introduction/why-vuetify/
 
 ### 3. Organisation du code  
 
