@@ -165,8 +165,8 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 **Endpoints API**:  
 
-* Récupérer les informations du profil de l'utilisateur connecté : GET /utilisateur/{id_utilisateur}/profil  
-* Mettre à jour les informations du profil de l'utilisateur connecté : PUT /utilisateur/{id_utilisateur}/profil  
+* Récupérer les informations du profil de l'utilisateur connecté : GET /utilisateur/{id_utilisateur}
+* Mettre à jour les informations du profil de l'utilisateur connecté : PUT /utilisateur/{id_utilisateur}  
 
 **Table de la DB**:  
 
