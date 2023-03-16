@@ -73,17 +73,15 @@ _Source:_ https://mariadb.org/
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
-
-![image](https://user-images.githubusercontent.com/75579209/225549415-f7ab96fa-27d2-4bc9-94e4-073f2801363d.png)
+![image](https://user-images.githubusercontent.com/75579209/225572615-e8904141-c3c1-4b3f-8f0c-9c74f13562d4.png)
 ## Tables
 
 * User : une par utilisateur avec ses informations générales
 > User_id : l'id de l'utilisateur, unique à chaque compte  
 > User_name : le nom de l'utilisateur  
 > User_firstname : le prénom de l'utilisateur  
-> User_email : l'adresse mail de l'utilisateur  
+> User_email : l'adresse mail de l'utilisateur 
+> User_password : mot de passe de l'utilisateur 
 > User_location : l'emplacement de l'utilisateur, ce n'est pas un emplacement en temps réel  
 > User_level : le "niveau" de l'utilisateur, si c'est un photographe professionnel ou amateur  
 > User_role : le rôle de l'utilisateur, un booléen pour savoir si l'utilisateur est admin ou pas  
