@@ -97,8 +97,4 @@ _Source:_ https://mariadb.org/
 > User_id : l'id de l'utilisateur qui a posté la photo  
 > Picture_link : le lien de l'image pour la retrouver sur le serveur  
 > Picture_description : Description de l'image faite par l'utilisateur  
-* Comments : table des commentaires qui est liée à l'utilisateur ayant écrit le commentaire ainsi que la photo commentée  
-* Filter_picture : table liant les filtres aux images, car il peut y en avoir plusieurs par images  
-* Filter : table des filtres, avec le nom et la description  
-* Likes : table liant l'utilisateur ayant fait un like et l'image likée  
-* Follower : table pour les utilisateurs suivi, reprenant l'utilisateur ainsi que celui qu'il suit  
+
