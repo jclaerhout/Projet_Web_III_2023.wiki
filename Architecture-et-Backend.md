@@ -73,8 +73,15 @@ _Source:_ https://mariadb.org/
 
 2. Diagrammes
 
+**Entité Association**
+
 ![image](https://user-images.githubusercontent.com/75579209/225572615-e8904141-c3c1-4b3f-8f0c-9c74f13562d4.png)
-## Tables
+
+**Entité Relationnelle**
+
+![EntitéRelationnel](https://user-images.githubusercontent.com/49154360/226113130-fb9fb027-bffe-403e-9ac2-30c4ec126e52.png)
+
+3. Description Tables
 
 * User : une par utilisateur avec ses informations générales
 > User_id : l'id de l'utilisateur, unique à chaque compte  
