@@ -71,7 +71,99 @@ En choisissant MariaDB comme système de gestion de base de données, Nous avons
 
 _Source:_ https://mariadb.org/  
 
-2. Diagrammes
+2. Code SQL de création de la base de données 
+
+```
+create table Categories (
+	id int not null auto_increment,
+	name varchar(50) not null unique,
+	description varchar(500),
+
+	primary key (id)
+);
+
+create table Users (
+	id int not null auto_increment,
+	name varchar(50) not null,
+	firstname varchar(50) not null,
+	email varchar(255) not null unique,
+	password varchar(255) not null,
+	location varchar(50) not null,
+	job varchar(255) not null,
+	
+	primary key (id)
+);
+
+create table Roles (
+	id int not null auto_increment,
+	name varchar(50) not null unique,
+	description varchar(500),
+
+	primary key (id)
+);
+
+create table Pictures (
+	id int not null auto_increment,
+	id_user int not null,
+	link varchar(255) not null unique,
+	description varchar(500),
+
+	primary key (id),
+	foreign key (id_user) references Users(id)
+);
+
+create table Relations (
+	id_follower int,
+	id_followed int,
+
+	primary key (id_follower, id_followed)
+	foreign key (id_follower) references Users(id),
+	foreign key (id_followed) references Users(id)
+	
+);
+
+create table Comments (
+	id int not null auto_increment,
+	id_user int not null,
+	id_picture int not null,
+	date timestamp default CURRENT_TIMESTAMP,
+	
+	primary key (id),
+	foreign key (id_user) references Users(id),
+	foreign key (id_picture) references Pictures(id)
+);
+
+create table Likes (
+	id_user int not null,
+	id_picture int not null,
+
+	primary key (id_user, id_picture),
+	foreign key (id_user) references Users(id),
+	foreign key (id_picture) references Pictures(id)
+);
+
+create table Users_Roles (
+	id_user int not null,
+	id_role int not null,
+
+	primary key (id_user, id_role),
+	foreign key (id_user) references Users(id),
+	foreign key (id_role) references Roles(id)
+);
+
+
+create table Categories_Pictures (
+	id_categorie int not null,
+	id_picture int not null,
+
+	primary key (id_categorie, id_picture),
+	foreign key (id_categorie) references Categories(id),
+	foreign key (id_picture) references Pictures(id)
+);
+```
+
+
+3. Diagrammes
 
 **Entité Association**
 
@@ -81,7 +173,7 @@ _Source:_ https://mariadb.org/
 
 ![EntitéRelationnel](https://user-images.githubusercontent.com/49154360/226113130-fb9fb027-bffe-403e-9ac2-30c4ec126e52.png)
 
-3. Description Tables
+4. Description Tables
 
 * User : une par utilisateur avec ses informations générales
 > User_id : l'id de l'utilisateur, unique à chaque compte  
