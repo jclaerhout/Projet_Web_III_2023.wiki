@@ -162,6 +162,9 @@ create table Categories_Pictures (
 );
 ```
 
+Diagramme ER   
+
+![Diagramme-ER](https://user-images.githubusercontent.com/115147258/226885340-0b37cd73-7456-47bf-916c-a0faaf7b628c.png)
 
 3. Diagrammes
 
