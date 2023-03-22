@@ -256,15 +256,25 @@ L'utilisateur connecté, lorsqu'il clique sur une photo à la possibilité de la
 - Le bouton n'est pas visible pour un utilisateur non connecté
 - Un message de confirmation apparait lorsque l'utilisateur clique sur le bouton
 
+### Dépendances techniques : 
+
+**Prérequis :** 
+Avoir son compte utilisateur et y être connecté, ainsi qu'avoir déjà posté une photo.  
+La base de données doit être opérationnelle.
+
+**Tables de la base de données utilisées :**
+La base de données va être d'abord lue, l'utilisateur connecté doit accéder à la photo qu'il veut supprimer, la table Pictures va être lue via la clé étrangère id_User et l'id de la photo.
+Ensuite pour la suppression, il va y avoir une écriture avec la suppression de la photo et de toutes les données qui lui sont liées, la lecture se fera sur la table Pictures, Comments, Likes et Categories_Pictures.
+
+**Endpoints API :**
+
+- Afficher la photo a supprimer : GET /Pictures/id
+- Suppression de la photo : DELETE /Pictures/id
+
+
 ### Maquette : 
 
 ![image](https://user-images.githubusercontent.com/75579209/222393008-bbea8f64-e1db-43f0-b086-95a62b239f35.png)
-
-### Tables de la db 
-
-La base de donnée va être utilisée en mode écriture et lecture. 
-Lecture pour afficher la photo sélectionnée avec sa description.
-Ecriture lorsque le bouton de suppression d'image est cliqué, la photo sera supprimée de la base de données.
 
 
 </p>
