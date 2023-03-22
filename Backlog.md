@@ -134,7 +134,7 @@ Une fois qu'il a cliqué sur le bouton, il sera redirigé sur la page d'accueil 
 
 <ins>Description</ins> :  
 Pour un utilisateur, l’étape qui suit l’inscription sera d’ajouter des informations à son profil. Certaines seront requise et d’autres facultative. Il sera plus avantageux pour les utilisateurs de compléter leur profil au maximum pour le rendre plus attrayant aux yeux de potentiel clients.
-Cette fonctionnalité sera accéssible grace à un bouton qui sera situé sur la page du profil pérsonnel et qui redirigera vers un formulaire.
+Cette fonctionnalité sera accéssible grace à un bouton qui situé sur la page du profil pérsonnel et qui redirigera vers le formulaire illustré sur la maquette ci-dessous.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
@@ -145,7 +145,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
  Facultatif :  
 
-  * Description personnel  
+  * Description personnelle  
   * Sexe/genre  
   * Localisation  
   * Matériel utilisé/favori  
@@ -153,7 +153,7 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 <ins>Critères d'acceptation</ins> :  
 
-* Bouton "complétion du profil" apparent dur le profil utilisateur  
+* Bouton "complétion du profil" apparent sur le profil utilisateur  
 * Tout les champs décrits ci-dessus sont complétable  
 * Bouton "compléter" pour sauvegarder les informations entrés
 * Message d'erreur en cas de nom complétions des champs requis  
@@ -161,7 +161,9 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 <ins>Dépendances techniques</ins> :  
 
-**Prérequis**:  Avoir créer un compte utilisateur et y être connecté.  
+**Prérequis**:  
+
+Avoir créer un compte utilisateur et y être connecté.  
 
 **Endpoints API**:  
 
