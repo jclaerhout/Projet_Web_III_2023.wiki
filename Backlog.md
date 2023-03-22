@@ -199,14 +199,14 @@ Poid de l’US: ~8 heures
 <p>
 
 <ins>Description</ins> :
-L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bouton  mettre en ligne des photos sur son profil personnel qui seront visibles par d’autres utilisateurs en dessous de ses informations personnelles.
+L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bouton  "mettre en ligne des photos" sur son profil personnel il pourra publier des photos qui seront ensuite visible sur son profil. Publié des photos permet aux autres utilisateurs connectés de voir quelles genre de photos l'utilisateur prend, et permet aussi à un utilisateur de mettre en avant son travail sur un espace qui lui est propre.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
  Critères d’acceptations:
   * Un bouton “Mettre en ligne des photos” sera disponible sur le profil.
   * Les photos sont visibles sur le profil personnel de l’utilisateur.
-  * Avant de poster une photo sur mon profil personnel, une demande confirmant l’action est  requise.
+  * Avant de poster une photo sur mon profil personnel, une demande confirmant l’action est requise.
   
  Poid de l’US:
   ~10 heures
