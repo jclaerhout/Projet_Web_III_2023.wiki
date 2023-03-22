@@ -203,6 +203,22 @@ L’utilisateur une fois inscrit pourra aller sur son profil et grâce à un bou
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
+<ins>Dépendances techniques</ins> :  
+
+**Prérequis**:  Avoir créer un compte utilisateur et y être connecté.
+
+**Endpoints API**:  
+
+* Récupérer la photo envoyé par le bouton "mettre en ligne des photos"
+* Mettre à jour le profil de l'utilisateur afin d'afficher la photo.  
+
+**Table de la DB**:  
+
+La base de données va être utilisée en mode écriture seulement dans un premier cas et en mode lecture-écriture dans un second cas:  
+
+1. La photo choisie sera simplement écrites dans la base de données.  
+2. Les photos de l'utilisateur dans la DB seront ensuite récupérées(lecture) et affichées sur son profil(écriture).
+
  Critères d’acceptations:
   * Un bouton “Mettre en ligne des photos” sera disponible sur le profil.
   * Les photos sont visibles sur le profil personnel de l’utilisateur.
