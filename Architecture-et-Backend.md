@@ -172,6 +172,8 @@ create table Categories_Pictures (
 **Entité Relationnelle**
 
 ![EntitéRelationnel](https://user-images.githubusercontent.com/49154360/226113130-fb9fb027-bffe-403e-9ac2-30c4ec126e52.png)
+![image](https://user-images.githubusercontent.com/75579209/226884422-b1c5c294-8467-492b-b773-08f5a1807a6c.png)
+
 
 4. Description Tables
 
