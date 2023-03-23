@@ -74,7 +74,7 @@ _Source:_ https://mariadb.org/
 2. Code SQL de création de la base de données 
 
 ```
-create table Categories (
+create table if not exists Categories (
 	id int not null auto_increment,
 	name varchar(50) not null unique,
 	description varchar(500),
@@ -82,7 +82,7 @@ create table Categories (
 	primary key (id)
 );
 
-create table Users (
+create table if not exists Users (
 	id int not null auto_increment,
 	name varchar(50) not null,
 	firstname varchar(50) not null,
@@ -94,7 +94,7 @@ create table Users (
 	primary key (id)
 );
 
-create table Roles (
+create table if not exists Roles (
 	id int not null auto_increment,
 	name varchar(50) not null unique,
 	description varchar(500),
@@ -102,7 +102,7 @@ create table Roles (
 	primary key (id)
 );
 
-create table Pictures (
+create table if not exists Pictures (
 	id int not null auto_increment,
 	id_user int not null,
 	link varchar(255) not null unique,
@@ -112,7 +112,7 @@ create table Pictures (
 	foreign key (id_user) references Users(id)
 );
 
-create table Relations (
+create table if not exists Relations (
 	id_follower int,
 	id_followed int,
 
@@ -122,7 +122,7 @@ create table Relations (
 	
 );
 
-create table Comments (
+create table if not exists Comments (
 	id int not null auto_increment,
 	id_user int not null,
 	id_picture int not null,
@@ -133,7 +133,7 @@ create table Comments (
 	foreign key (id_picture) references Pictures(id)
 );
 
-create table Likes (
+create table if not exists Likes (
 	id_user int not null,
 	id_picture int not null,
 
@@ -142,7 +142,7 @@ create table Likes (
 	foreign key (id_picture) references Pictures(id)
 );
 
-create table Users_Roles (
+create table if not exists Users_Roles (
 	id_user int not null,
 	id_role int not null,
 
@@ -152,7 +152,7 @@ create table Users_Roles (
 );
 
 
-create table Categories_Pictures (
+create table if not exists Categories_Pictures (
 	id_categorie int not null,
 	id_picture int not null,
 
