@@ -23,10 +23,10 @@ DELETE | /users/:user_id/unfollow | Supprime la relation de suivi entre l'utilis
 Méthode HTTP | Endpoint | Description
 -- | -- | --
 GET | /users/:user_id/pictures | Récupère toutes les images associées à un compte user
-GET | /users/:user_id/pictures/:picture_id | Récupère les détails d'une image associées à compte user (likes, catégories, commentaires, ...)
+GET | /pictures/:picture_id | Récupère les détails d'une image sur base de son identifiant (likes, catégories, commentaires, ...)
 POST | /users/:user_id/pictures | Ajoute une nouvelle image à la collection d'un compte user spécifié
-PUT | /users/:user_id/pictures/:id | Met à jour une image d'un compte user sur base de son identifiant
-DELETE | /users/:user_id/pictures/:id | Supprime une image d'un compte user sur base de son identifiant
+PUT | /pictures/:picture_id | Met à jour une image sur base de son identifiant
+DELETE | /pictures/:picture_id | Supprime une image sur base de son identifiant
 
 ## Likes
 Méthode HTTP | Endpoint | Description
