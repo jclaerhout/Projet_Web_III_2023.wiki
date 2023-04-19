@@ -3,6 +3,7 @@ Notre API utilise plusieurs ressources : USERS, PHOTOS
 
 # Users
 
+# Photos
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
