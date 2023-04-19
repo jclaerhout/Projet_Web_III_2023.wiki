@@ -24,6 +24,8 @@ Nous avons choisi d'utiliser Github Projects pour notre projet et nous en sommes
 
 ## Gestionnaire de temps
 
+Nous utilisons Clockify comme gestionnaire de temps depuis le début de notre projet. C'est très simple d'utilisation, gratuit, et ça prend très peu de temps à utiliser il suffit juste de le lancer quand nous commençons à travailler et de le couper quand nous avons finit. Nous trions aussi nos temps ajouté dans différentes catégories afin d'avoir une meilleure idée et souvenirs sur ce qui nous est le plus prenant en terme de temps.
+
 ## Outils de communication et de partage
 
 ## Outils de développement
