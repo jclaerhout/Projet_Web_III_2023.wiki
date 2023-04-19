@@ -51,7 +51,7 @@ DELETE | /pictures/:id | Supprime l'image avec l'identifiant spécifié
   - les éventuels paramètres disponibles
   - un exemple de requête
   - un exemple de réponse"
-- L'API respecte globalement les principes REST   
-Swagger respecte ces principes en permettant aux développeurs de décrire leurs API de manière claire et précise. Les descriptions des API Swagger incluent des informations sur les méthodes HTTP, les URI, les formats de réponse et bien plus encore. Cela permet aux clients d'interagir avec l'API de manière uniforme, respectant ainsi les principes REST.   
+- L'API respecte globalement les principes REST      
 - Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.  
 - Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+Swagger respecte ces principes en permettant aux développeurs de décrire leurs API de manière claire et précise. Les descriptions des API Swagger incluent des informations sur les méthodes HTTP, les URI, les formats de réponse et bien plus encore. Cela permet aux clients d'interagir avec l'API de manière uniforme, respectant ainsi les principes REST.
