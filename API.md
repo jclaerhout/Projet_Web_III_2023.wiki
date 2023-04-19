@@ -3,6 +3,18 @@ Notre API utilise plusieurs ressources : USERS, PHOTOS
 
 # Users
 
+
+Méthode HTTP | Route | Description
+-- | -- | --
+GET | /users | Récupérer la liste de tous les utilisateurs
+GET | /users/:id | Récupérer un utilisateur sur base de son identifiant
+POST | /users | Créer un nouvel utilisateur
+PUT | /users/:id | Mettre à jour les informations d'un utilisateur existant en fonction de son identifiant
+DELETE | /users/:id | Supprimer un utilisateur sur base de son identifiant
+
+
+
+
 # Photos
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
