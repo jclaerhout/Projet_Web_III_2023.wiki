@@ -8,6 +8,7 @@ Méthode HTTP | Route | Description
 -- | -- | --
 GET | /users | Récupérer la liste de tous les utilisateurs
 GET | /users/:id | Récupérer un utilisateur sur base de son identifiant
+GET | /users/:id/relations | Récupérer les suiveurs et suivi d'un utilisateur
 POST | /users | Créer un nouvel utilisateur
 PUT | /users/:id | Mettre à jour les informations d'un utilisateur existant en fonction de son identifiant
 DELETE | /users/:id | Supprimer un utilisateur sur base de son identifiant
