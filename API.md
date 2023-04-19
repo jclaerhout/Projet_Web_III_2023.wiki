@@ -1,5 +1,5 @@
 # Description
-Notre API utilise plusieurs ressources : USERS, RELATIONS, PHOTOS
+Notre API utilise plusieurs ressources : Users, Relations, Pictures
 
 ## Users
 Méthode HTTP | Route | Description
@@ -14,12 +14,26 @@ DELETE | /users/:id | Supprimer un utilisateur sur base de son identifiant
 ## Relations
 Méthode HTTP | Endpoint | Description
 -- | -- | --
-POST | /users/:id/follow | Ajoute un utilisateur en tant que follower de l'utilisateur avec l'identifiant spécifié
-DELETE | /users/:id/unfollow | Supprime la relation de suivi entre l'utilisateur et l'utilisateur avec l'identifiant spécifié
 GET | /users/:id/followers | Récupère la liste des utilisateurs qui suivent l'utilisateur avec l'identifiant spécifié
 GET | /users/:id/following | Récupère la liste des utilisateurs que l'utilisateur avec l'identifiant spécifié suit
+POST | /users/:id/follow | Ajoute un utilisateur en tant que follower de l'utilisateur avec l'identifiant spécifié
+DELETE | /users/:id/unfollow | Supprime la relation de suivi entre l'utilisateur et l'utilisateur avec l'identifiant spécifié
 
-## Photos
+## Pictures
+Méthode HTTP | Endpoint | Description
+-- | -- | --
+GET | /users/:id/pictures | Récupère toutes les images associées à un compte user
+GET | /pictures/:id | Récupère les détails de l'image avec l'identifiant spécifié
+GET | /pictures/:id/comments | Récupère les commentaires de l'image avec l'identifiant spécifié
+GET | /pictures/:id/likes | Récupère les likes de l'image avec l'identifiant spécifié
+GET | /pictures/:id/categories | Récupère les catégories de l'image avec l'identifiant spécifié
+POST | /users/:id/pictures | Ajoute une nouvelle image à la collection d'un compte user spécifié
+PUT | /pictures/:id | Met à jour l'image avec l'identifiant spécifié
+DELETE | /pictures/:id | Supprime l'image avec l'identifiant spécifié
+
+
+
+
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
