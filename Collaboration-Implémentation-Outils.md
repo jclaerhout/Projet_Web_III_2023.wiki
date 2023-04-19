@@ -31,7 +31,7 @@ Voici la liste des outils que nous utilisons actuellement, cette liste est évid
 
 * Prettier (https://prettier.io/)      
 * ESLint (https://eslint.org/)   
-* PostMan (https://web.postman.co/)       
+* Swagger (https://swagger.io/)      
 
 ## Autres outils
 
