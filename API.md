@@ -1,36 +1,38 @@
 # Description
-Notre API utilise plusieurs ressources : Users, Relations, Pictures
+Voici un descriptif des différents endpoints possibles de notre API
 
 ## Users
 Méthode HTTP | Route | Description
 -- | -- | --
 GET | /users | Récupérer la liste de tous les utilisateurs
-GET | /users/:id | Récupérer un utilisateur sur base de son identifiant
+GET | /users/:user_id | Récupérer un utilisateur sur base de son identifiant
 POST | /users | Créer un nouvel utilisateur
-PUT | /users/:id | Mettre à jour les informations d'un utilisateur existant en fonction de son identifiant
-DELETE | /users/:id | Supprimer un utilisateur sur base de son identifiant
+PUT | /users/:user_id | Mettre à jour les informations d'un utilisateur existant en fonction de son identifiant
+DELETE | /users/:user_id | Supprimer un utilisateur sur base de son identifiant
 
 
 ## Relations
 Méthode HTTP | Endpoint | Description
 -- | -- | --
-GET | /users/:id/followers | Récupère la liste des utilisateurs qui suivent l'utilisateur avec l'identifiant spécifié
-GET | /users/:id/following | Récupère la liste des utilisateurs que l'utilisateur avec l'identifiant spécifié suit
-POST | /users/:id/follow | Ajoute un utilisateur en tant que follower de l'utilisateur avec l'identifiant spécifié
-DELETE | /users/:id/unfollow | Supprime la relation de suivi entre l'utilisateur et l'utilisateur avec l'identifiant spécifié
+GET | /users/:user_id/followers | Récupère la liste des utilisateurs qui suivent l'utilisateur avec l'identifiant spécifié
+GET | /users/:user_id/following | Récupère la liste des utilisateurs que l'utilisateur avec l'identifiant spécifié suit
+POST | /users/:user_id/follow | Ajoute un utilisateur en tant que follower de l'utilisateur avec l'identifiant spécifié
+DELETE | /users/:user_id/unfollow | Supprime la relation de suivi entre l'utilisateur et l'utilisateur avec l'identifiant spécifié
 
 ## Pictures
 Méthode HTTP | Endpoint | Description
 -- | -- | --
-GET | /users/:id/pictures | Récupère toutes les images associées à un compte user
-GET | /users/:id/pictures/:id | Récupère les détails d'une image d'un compte user sur base de son identifiant 
-GET | /users/:id/pictures/:id/comments | Récupère les commentaires d'une image d'un compte user sur base de son identifiant
-GET | /users/:id/pictures/:id/likes | Récupère les likes d'une image d'un compte user sur base de son identifiant 
-GET | /users/:id/pictures/:id/categories | Récupère les catégories d'une image d'un compte user sur base de son identifiant
-POST | /users/:id/pictures | Ajoute une nouvelle image à la collection d'un compte user spécifié
-PUT | /users/:id/pictures/:id | Met à jour une image d'un compte user sur base de son identifiant
-DELETE | /users/:id/pictures/:id | Supprime une image d'un compte user sur base de son identifiant
+GET | /users/:user_id/pictures | Récupère toutes les images associées à un compte user
+GET | /users/:user_id/pictures/:picture_id | Récupère les détails d'une image associées à compte user (likes, catégories, commentaires, ...)
+POST | /users/:user_id/pictures | Ajoute une nouvelle image à la collection d'un compte user spécifié
+PUT | /users/:user_id/pictures/:id | Met à jour une image d'un compte user sur base de son identifiant
+DELETE | /users/:user_id/pictures/:id | Supprime une image d'un compte user sur base de son identifiant
 
+## Likes
+Méthode HTTP | Endpoint | Description
+-- | -- | --
+GET | /pictures/:picture_id/likes | Récupère les likes d'une image
+POST | /pictures/:picture_id/likes | Ajoute un like à une image 
 
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
