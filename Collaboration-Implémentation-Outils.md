@@ -6,6 +6,18 @@ _[Présentation de la manière dont votre groupe s'organise : réunions, communi
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
 
+Il y a une très bonne entente dans le groupe, nous n'avons pas de difficultés à nous réunir pour travailler. La répartition des tâches est claire et nous en sommes satisfait.
+
+Tout se passe très bien jusqu'à présent. Nous n'avons pas rencontré de problèmes majeurs lors de notre travail. Nous avons réussi à maintenir une bonne communication entre les membres du groupe, ce qui nous a permis de travailler efficacement et de manière organisée.
+
+Nous n'avons pas rencontré de difficultés particulières, mais lorsque des défis mineurs se sont présentés, nous les avons rapidement résolus grâce à une collaboration étroite et une bonne communication. Nous avons également pris des décisions conjointes pour garantir que tout le monde était satisfait des solutions proposées.
+
+En ce qui concerne l'organisation du groupe, nous avons travaillé dur pour nous assurer que chacun avait une compréhension claire de son rôle et de ses responsabilités. Tout le monde a également contribué de manière égale, ce qui a été essentiel pour garantir que le travail a été effectué de manière efficace et en temps voulu.
+
+En termes de la perception de l'organisation et de la contribution des membres du groupe, nous avons encouragé une communication ouverte et transparente pour garantir que tous les membres se sentent impliqués et engagés. Si des problèmes devaient survenir, nous avons prévu de les résoudre ensemble et de manière constructive.
+
+Dans l'ensemble, nous sommes très satisfaits de notre travail jusqu'à présent et avons réussi à travailler en équipe de manière efficace et organisée. Nous continuerons à travailler ensemble pour maintenir cet élan et nous sommes prêts à relever tout défi qui pourrait survenir.  
+
 # Outils utilisés
 
 ## Git 
