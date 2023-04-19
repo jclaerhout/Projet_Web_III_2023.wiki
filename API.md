@@ -52,8 +52,8 @@ Ressources exposées, choix de nommage, technologie utilisée… Les noms et con
   - les éventuels paramètres disponibles
   - un exemple de requête
   - un exemple de réponse"
-- L'API respecte globalement les principes REST   
+# L'API respecte globalement les principes REST      
 Node Express est un framework open-source pour le développement d'applications Web en JavaScript basé sur Node.js. Il fournit des fonctionnalités pour la création d'API Web RESTful, la gestion des routes, la gestion des middlewares et la manipulation des requêtes et réponses HTTP. Node Express respecte les principes de REST en utilisant les routes pour mapper les méthodes HTTP à des fonctions de middleware/contrôleur pour manipuler les ressources de l'application.         
-- Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.  
-- Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+# Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.     
+# Le groupe utilise un outil adéquat dédié pour tester son API lors du développement      
 Swagger respecte ces principes en permettant aux développeurs de décrire leurs API de manière claire et précise. Les descriptions des API Swagger incluent des informations sur les méthodes HTTP, les URI, les formats de réponse et bien plus encore. Cela permet aux clients d'interagir avec l'API de manière uniforme, respectant ainsi les principes REST.
