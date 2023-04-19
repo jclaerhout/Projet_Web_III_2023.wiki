@@ -24,6 +24,9 @@ _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si 
 
 _[IDE, extensions, test, etc...]_
 
+*Prettier(https://prettier.io/)      
+*ESLint(https://eslint.org/)    
+
 ## Autres outils
 
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
