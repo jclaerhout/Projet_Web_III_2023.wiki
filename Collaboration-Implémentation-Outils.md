@@ -39,7 +39,10 @@ Nous n'utilisons pas d'autres outils pour le moment.
 
 # Qualité du code
 
-Les conventions de codage en JavaScript comprennent l'utilisation de la notation CamelCase pour les noms de variables et de fonctions, la préférence pour l'utilisation de const et let plutôt que var pour déclarer des variables, et l'utilisation d'espaces pour améliorer la lisibilité du code. Les blocs de code doivent être délimités par des accolades et le point-virgule doit être utilisé pour terminer les instructions. Les commentaires sont également importants pour expliquer le code et les sections clés doivent être séparées par des lignes vides.   
+Les conventions de codage qui sont appliquées dans notre projet sont les suivantes: 
+* la notation camelCase pour les noms de variables et de fonctions. Ex: maVariable
+* la préférence pour l'utilisation de const et let plutôt que var pour déclarer des variables.
+* Les commentaires sont également importants pour expliquer le code et les sections clés doivent être séparées par des lignes vides.   
 
 Voici deux outils de "linting" que nous utilisons :   
 * ESLint (https://eslint.org/)   
