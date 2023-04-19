@@ -44,8 +44,5 @@ Les conventions de codage qui sont appliquées dans notre projet sont les suivan
 * la préférence pour l'utilisation de const et let plutôt que var pour déclarer des variables.
 * Les commentaires sont également importants pour expliquer le code et les sections clés doivent être séparées par des lignes vides.   
 
-Voici deux outils de "linting" que nous utilisons :   
-* ESLint (https://eslint.org/)   
-* Prettier (https://prettier.io/) 
 
 
