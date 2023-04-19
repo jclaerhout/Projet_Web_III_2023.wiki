@@ -14,9 +14,13 @@ Il y a une très bonne entente dans le groupe, nous n'avons pas de difficultés 
 
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
+Git est le centre de notre Projet et nous l'utilisons constamment. Que ce soit le wiki pour documenter notre avancée/état ou bien Github project pour gérer notre organisation et la répartition des tâches. Sans oublier la centralisation du code. 
+
 ## Gestionnaire de tâches
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+
+Nous avons choisi d'utiliser Github Projects pour notre projet et nous en sommes très satisfaits. Cet outil nous permet d'organiser notre travail et suivre l'avancement de chaque tâche. Nous n'avons pas eu de problème depuis le début du projet. Nous pouvons facilement ajouter des tâches, les affecter à des membres de l'équipe, suivre leur progression et collaborer en temps réel. Github Projects nous offre aussi la possibilité d'utiliser des fonctionnalités telles que des étiquettes et des filtres pour trier et classer les tâches en fonction de leur importance et de leur urgence.
 
 ## Gestionnaire de temps
 
