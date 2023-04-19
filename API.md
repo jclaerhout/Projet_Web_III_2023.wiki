@@ -1,17 +1,24 @@
 # Description
-Notre API utilise plusieurs ressources : USERS, PHOTOS
+Notre API utilise plusieurs ressources : USERS, RELATIONS, PHOTOS
 
-# Users
-
-
+**Users**
 Méthode HTTP | Route | Description
 -- | -- | --
 GET | /users | Récupérer la liste de tous les utilisateurs
 GET | /users/:id | Récupérer un utilisateur sur base de son identifiant
-GET | /users/:id/relations | Récupérer les suiveurs et suivi d'un utilisateur
 POST | /users | Créer un nouvel utilisateur
 PUT | /users/:id | Mettre à jour les informations d'un utilisateur existant en fonction de son identifiant
 DELETE | /users/:id | Supprimer un utilisateur sur base de son identifiant
+
+
+**Relations**
+Méthode HTTP | Endpoint | Description
+-- | -- | --
+POST | /users/:id/follow | Ajoute un utilisateur en tant que follower de l'utilisateur avec l'identifiant spécifié
+DELETE | /users/:id/unfollow | Supprime la relation de suivi entre l'utilisateur et l'utilisateur avec l'identifiant spécifié
+GET | /users/:id/followers | Récupère la liste des utilisateurs qui suivent l'utilisateur avec l'identifiant spécifié
+GET | /users/:id/following | Récupère la liste des utilisateurs que l'utilisateur avec l'identifiant spécifié suit
+
 
 
 
