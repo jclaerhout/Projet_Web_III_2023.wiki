@@ -1,5 +1,7 @@
-# API
+# Description
 Notre API utilise plusieurs ressources : USERS, PHOTOS
+
+# Users
 
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
