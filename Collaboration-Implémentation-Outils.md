@@ -32,8 +32,11 @@ Nous utilisons Clockify (https://app.clockify.me/) comme gestionnaire de temps d
 
 _[IDE, extensions, test, etc...]_
 
+Voici la liste des outils que nous utilisons actuellement, cette liste est évidemment susceptible de changé dans le futur :   
+
 * Prettier (https://prettier.io/)      
-* ESLint (https://eslint.org/)    
+* ESLint (https://eslint.org/)   
+* PostMan (https://web.postman.co/)       
 
 ## Autres outils
 
