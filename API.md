@@ -23,24 +23,17 @@ DELETE | /users/:id/unfollow | Supprime la relation de suivi entre l'utilisateur
 Méthode HTTP | Endpoint | Description
 -- | -- | --
 GET | /users/:id/pictures | Récupère toutes les images associées à un compte user
-GET | /users/:id/pictures/:id | Récupère les détails de l'image d'un compte user sur base de son identifiant 
-GET | /users/:id/pictures/:id/comments | Récupère les commentaires de l'image d'un compte user sur base de son identifiant spécifié
-GET | /pictures/:id/likes | Récupère les likes de l'image avec l'identifiant spécifié
-GET | /pictures/:id/categories | Récupère les catégories de l'image avec l'identifiant spécifié
+GET | /users/:id/pictures/:id | Récupère les détails d'une image d'un compte user sur base de son identifiant 
+GET | /users/:id/pictures/:id/comments | Récupère les commentaires d'une image d'un compte user sur base de son identifiant
+GET | /users/:id/pictures/:id/likes | Récupère les likes d'une image d'un compte user sur base de son identifiant 
+GET | /users/:id/pictures/:id/categories | Récupère les catégories d'une image d'un compte user sur base de son identifiant
 POST | /users/:id/pictures | Ajoute une nouvelle image à la collection d'un compte user spécifié
-PUT | /pictures/:id | Met à jour l'image avec l'identifiant spécifié
-DELETE | /pictures/:id | Supprime l'image avec l'identifiant spécifié
+PUT | /users/:id/pictures/:id | Met à jour une image d'un compte user sur base de son identifiant
+DELETE | /users/:id/pictures/:id | Supprime une image d'un compte user sur base de son identifiant
 
 
-
-
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
-
-[ Pour rappel : 
-
 
 
 # Les choix de conception de l'API sont expliqués sur le Wiki :    
