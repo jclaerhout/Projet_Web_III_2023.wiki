@@ -1,10 +1,8 @@
 # Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Notre groupe s'organise la plupart du temps oralement à l'Ephec pour préparer une futur réunion que nous confirmons par la suite sur Discord, l'endroit ou la réunion à lieux. Nous somme très souvent en communication sur notre projet afin de planifier l'évolution de notre projet.
 
 # Ambiance dans le groupe
-
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
 
 Il y a une très bonne entente dans le groupe, nous n'avons pas de difficultés à nous réunir pour travailler. La répartition des tâches est claire et nous en sommes satisfait. Le peu de problème que nous avons rencontrés se sont résolu par eux même. 
 
@@ -12,13 +10,9 @@ Il y a une très bonne entente dans le groupe, nous n'avons pas de difficultés 
 
 ## Git 
 
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
-
 Git est le centre de notre Projet et nous l'utilisons constamment. Que ce soit le wiki pour documenter notre avancée/état ou bien Github project pour gérer notre organisation et la répartition des tâches. Sans oublier la centralisation du code. 
 
 ## Gestionnaire de tâches
-
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
 Nous avons choisi d'utiliser Github Projects pour notre projet et nous en sommes très satisfaits. Cet outil nous permet d'organiser notre travail et suivre l'avancement de chaque tâche. Nous n'avons pas eu de problème depuis le début du projet. Nous pouvons facilement ajouter des tâches, les affecter à des membres de l'équipe, suivre leur progression et collaborer en temps réel. Github Projects nous offre aussi la possibilité d'utiliser des fonctionnalités telles que des étiquettes et des filtres pour trier et classer les tâches en fonction de leur importance et de leur urgence.
 
@@ -28,9 +22,9 @@ Nous utilisons Clockify (https://app.clockify.me/) comme gestionnaire de temps d
 
 ## Outils de communication et de partage
 
-## Outils de développement
+Notre communication dans le projet est centralisé sur un serveur discord ou nous partageons les informations sur nos futurs réunions de travail ou encore les liens utiles à notre projet. Les réunions ont elles aussi lieu sur Discord tout les mercredis et occasionnellement le week-end.
 
-_[IDE, extensions, test, etc...]_
+## Outils de développement
 
 Voici la liste des outils que nous utilisons actuellement, cette liste est évidemment susceptible de changé dans le futur :   
 
@@ -40,8 +34,7 @@ Voici la liste des outils que nous utilisons actuellement, cette liste est évid
 
 ## Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
+Nous n'utilisons pas d'autres outils pour le moment.
 
 # Qualité du code
 
