@@ -10,7 +10,10 @@ Il y a une très bonne entente dans le groupe, nous n'avons pas de difficultés 
 
 ## Git 
 
-Git est le centre de notre Projet et nous l'utilisons constamment. Que ce soit le wiki pour documenter notre avancée/état ou bien Github project pour gérer notre organisation et la répartition des tâches. Sans oublier la centralisation du code. 
+Git est le centre de notre Projet et nous l'utilisons constamment. Il nous sert principalement à référencer tous les historiques des versions et visualiser l'avancée du projet. Nous utilisons également le wiki pour documenter notre le cahier des charges de notre projet.  
+Notre workflow git est décrit sur le schéma ci-dessous.  
+![Workflow git](https://user-images.githubusercontent.com/49154360/233293701-362fa45d-7f1d-476c-a5ba-d2c3722e8606.png)
+
 
 ## Gestionnaire de tâches
 
