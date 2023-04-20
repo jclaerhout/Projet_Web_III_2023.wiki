@@ -46,6 +46,7 @@ Les conventions de codage qui sont appliquées dans notre projet sont les suivan
 * la notation camelCase pour les noms de variables et de fonctions. Ex: maVariable
 * la préférence pour l'utilisation de const et let plutôt que var pour déclarer des variables.
 * Les commentaires sont également importants pour expliquer le code et les sections clés doivent être séparées par des lignes vides.   
+à compléter ( il en manque )   
 
 
 
