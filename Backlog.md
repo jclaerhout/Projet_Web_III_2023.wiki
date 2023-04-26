@@ -59,21 +59,7 @@ Il pourra voir les photos en rapport aux mots clés de sa recherche.
 </details>
 
 ***
-### **US 3 : Footer**  -- attribution
-- En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
-
-<details><summary>Détails</summary>
-
-<ins>Description</ins> : 
-L'utilisateur pourra voir en bas de page du site les informations générales ainsi que le logo. Le footer se retrouvera sur toutes les pages, pour les utilisateurs non connectés et les utilisateurs connectés.
-
-<ins>Critères d'acceptations</ins> : 
- * A remplir
-
-</details>
-
-***
-### **US 4 : Création de profil**  -- attribution
+### **US 3 : Création de profil**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaiterais me créer un profil personnel afin d’accéder au site web
 
 <details><summary>Détails</summary>
@@ -91,7 +77,7 @@ Les autres informations pourront être ajoutées par la suite.
 </details>
 
 ***
-### **US 5 : Connexion au profil**  -- attribution
+### **US 4 : Connexion au profil**  -- attribution
 - En tant qu’utilisateur non connecté, je souhaiterais me connecter à mon profil utilisateur afin d’y accéder
 
 <details><summary>Détails</summary>
@@ -110,7 +96,7 @@ Critères d'acceptation :
 </details>
 
 ***
-### **US 6 : Deconnexion du profil**  -- attribution
+### **US 5 : Deconnexion du profil**  -- attribution
 - En tant qu’utilisateur connecté, je souhaiterais pouvoir me déconnecter de ma session afin de protéger mes données personnelles
 
 <details><summary>Détails</summary>
@@ -124,6 +110,20 @@ Une fois qu'il a cliqué sur le bouton, il sera redirigé sur la page d'accueil 
 </details>
 
 ***
+### **US 6 : Footer**  -- attribution
+- En tant qu’utilisateur non connecté, je souhaiterais pouvoir visualiser le footer du site web afin d’avoir accès au sitemap, au logo ainsi qu’à des informations légales concernant le site
+
+<details><summary>Détails</summary>
+
+<ins>Description</ins> : 
+L'utilisateur pourra voir en bas de page du site les informations générales ainsi que le logo. Le footer se retrouvera sur toutes les pages, pour les utilisateurs non connectés et les utilisateurs connectés.
+
+<ins>Critères d'acceptations</ins> : 
+ * A remplir
+
+</details>
+
+
 ### **US 7 : Completion profil**  -- Julien
 
 - En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
