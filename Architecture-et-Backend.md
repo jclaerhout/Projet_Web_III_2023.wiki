@@ -74,91 +74,90 @@ _Source:_ https://mariadb.org/
 2. Code SQL de création de la base de données 
 
 ```
-create table if not exists Categories (
-	id int not null auto_increment,
-	name varchar(50) not null unique,
-	description varchar(500),
+CREATE TABLE IF NOT EXISTS Categories (
+	id INT NOT NULL auto_increment,
+	name VARCHAR(50) NOT NULL UNIQUE,
+	description VARCHAR(500),
 
-	primary key (id)
+	PRIMARY KEY (id)
 );
 
-create table if not exists Users (
-	id int not null auto_increment,
-	name varchar(50) not null,
-	firstname varchar(50) not null,
-	email varchar(255) not null unique,
-	password varchar(255) not null,
-	location varchar(50) not null,
-	job varchar(255) not null,
+CREATE TABLE IF NOT EXISTS Users (
+	id INT NOT NULL auto_increment,
+	name VARCHAR(50) NOT NULL,
+	firstname VARCHAR(50) NOT NULL,
+	email VARCHAR(255) NOT NULL UNIQUE,
+	password VARCHAR(255) NOT NULL,
+	location VARCHAR(50) NOT NULL,
+	job VARCHAR(255) NOT NULL,
 	
-	primary key (id)
+	PRIMARY KEY (id)
 );
 
-create table if not exists Roles (
-	id int not null auto_increment,
-	name varchar(50) not null unique,
-	description varchar(500),
+CREATE TABLE IF NOT EXISTS Roles (
+	id INT NOT NULL auto_increment,
+	name VARCHAR(50) NOT NULL UNIQUE,
+	description VARCHAR(500),
 
-	primary key (id)
+	PRIMARY KEY (id)
 );
 
-create table if not exists Pictures (
-	id int not null auto_increment,
-	id_user int not null,
-	link varchar(255) not null unique,
-	description varchar(500),
+CREATE TABLE IF NOT EXISTS Pictures (
+	id INT NOT NULL auto_increment,
+	id_user INT NOT NULL,
+	link VARCHAR(255) NOT NULL UNIQUE,
+	description VARCHAR(500),
 
-	primary key (id),
-	foreign key (id_user) references Users(id)
+	PRIMARY KEY (id),
+	FOREIGN KEY (id_user) REFERENCES Users(id)
 );
 
-create table if not exists Relations (
-	id_follower int,
-	id_followed int,
+CREATE TABLE IF NOT EXISTS Relations (
+	id_follower INT,
+	id_followed INT,
 
-	primary key (id_follower, id_followed)
-	foreign key (id_follower) references Users(id),
-	foreign key (id_followed) references Users(id)
+	PRIMARY KEY (id_follower, id_followed),
+	FOREIGN KEY (id_follower) REFERENCES Users(id),
+	FOREIGN KEY (id_followed) REFERENCES Users(id)
 	
 );
 
-create table if not exists Comments (
-	id int not null auto_increment,
-	id_user int not null,
-	id_picture int not null,
-	date timestamp default CURRENT_TIMESTAMP,
+CREATE TABLE IF NOT EXISTS Comments (
+	id INT NOT NULL auto_increment,
+	id_user INT NOT NULL,
+	id_picture INT NOT NULL,
+	DATE TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 	
-	primary key (id),
-	foreign key (id_user) references Users(id),
-	foreign key (id_picture) references Pictures(id)
+	PRIMARY KEY (id),
+	FOREIGN KEY (id_user) REFERENCES Users(id),
+	FOREIGN KEY (id_picture) REFERENCES Pictures(id)
 );
 
-create table if not exists Likes (
-	id_user int not null,
-	id_picture int not null,
+CREATE TABLE IF NOT EXISTS Likes (
+	id_user INT NOT NULL,
+	id_picture INT NOT NULL,
 
-	primary key (id_user, id_picture),
-	foreign key (id_user) references Users(id),
-	foreign key (id_picture) references Pictures(id)
+	PRIMARY KEY (id_user, id_picture),
+	FOREIGN KEY (id_user) REFERENCES Users(id),
+	FOREIGN KEY (id_picture) REFERENCES Pictures(id)
 );
 
-create table if not exists Users_Roles (
-	id_user int not null,
-	id_role int not null,
+CREATE TABLE IF NOT EXISTS Users_Roles (
+	id_user INT NOT NULL,
+	id_role INT NOT NULL,
 
-	primary key (id_user, id_role),
-	foreign key (id_user) references Users(id),
-	foreign key (id_role) references Roles(id)
+	PRIMARY KEY (id_user, id_role),
+	FOREIGN KEY (id_user) REFERENCES Users(id),
+	FOREIGN KEY (id_role) REFERENCES Roles(id)
 );
 
+CREATE TABLE IF NOT EXISTS Categories_Pictures (
+	id_categorie INT NOT NULL,
+	id_picture INT NOT NULL,
 
-create table if not exists Categories_Pictures (
-	id_categorie int not null,
-	id_picture int not null,
-
-	primary key (id_categorie, id_picture),
-	foreign key (id_categorie) references Categories(id),
-	foreign key (id_picture) references Pictures(id)
+	PRIMARY KEY (id_categorie, id_picture),
+	FOREIGN KEY (id_categorie) REFERENCES Categories(id),
+	FOREIGN KEY (id_picture) REFERENCES Pictures(id)
 );
 ```
 
