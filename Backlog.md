@@ -123,7 +123,7 @@ L'utilisateur pourra voir en bas de page du site les informations générales ai
 
 </details>
 
-
+***
 ### **US 7 : Completion profil**  -- Julien
 
 - En tant qu’utilisateur connecté, je souhaiterais ajouter mes informations personnelles afin de compléter mon profil
