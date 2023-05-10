@@ -320,7 +320,7 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 <details><summary>Détails</summary>
 
 <p>
-<ins>Description</ins> :
+<ins>Description</ins> : 
 </p>
 
 </details>
@@ -338,13 +338,45 @@ Pour créer une galerie photo, un bouton ‘+’ devra être présent au-dessus 
 </details>
 
 ***
-### **US 13 : Recherche d'utilisateur**  -- attribution
+### **US 13 : Recherche d'utilisateur**  -- Oscar
 - En tant qu’utilisateur non connecté, je souhaite pouvoir rechercher un utilisateur afin d’avoir des infos sur lui
 
 <details><summary>Détails</summary>
 
 <p>
 <ins>Description</ins> :
+L'utilisateur non connecté clique sur la barre de recherche pour chercher un utilisateur ayant un compte sur le site. La barre se trouve au centre de la barre de navigation et la recherche se fait en fonction du nom et du prénom de l'utilisateur recherché.
+
+### Critères d'acceptation : 
+- La barre de recherche est cliquable et se trouve au centre de la barre de recherche.
+- La recherche est automatique et évolutive, c'est à dire que les correspondances possibles s'affichent automatiquement lorsque l'utilisateur tape une lettre ou un mot dans la barre de recherche. Et inversement s'il en enlève.
+- La recherche donne bien tous les utilisateurs correspondants.
+- Le nom et prénom des utilisateurs affichés sont cliquables et redirigent vers la page de profil.
+
+### Dépendances techniques : 
+
+**Prérequis :**  
+La base de données doit être opérationnelle et la barre de navigation doit exister.
+
+**Tables de la base de données utilisées :**
+La base de données va être lue pour récupérer les infos des utilisateurs recherchés, leur id, nom et prénom.
+
+**Endpoints API :**
+
+- Rechercher un utilisateur : GET /search
+
+
+### Maquette : 
+
+- Barre de recherche lorsque le focus n'est pas dessus : 
+
+![image](https://github.com/jclaerhout/Projet_Web_III_2023/assets/75579209/f0f35e54-e287-4edc-99e8-22f0f394bb0a)
+
+- Barre de recherche quand le focus est dessus et que la lettre "J" à été écrite : 
+
+![image](https://github.com/jclaerhout/Projet_Web_III_2023/assets/75579209/c3825f0c-22e4-459a-a508-e2ede0f41667)
+
+
 </p>
 
 </details>
