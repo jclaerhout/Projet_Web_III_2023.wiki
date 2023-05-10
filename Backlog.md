@@ -376,6 +376,8 @@ La base de données va être lue pour récupérer les infos des utilisateurs rec
 
 ![image](https://github.com/jclaerhout/Projet_Web_III_2023/assets/75579209/c3825f0c-22e4-459a-a508-e2ede0f41667)
 
+### Poids de la US : 
+~8h
 
 </p>
 
