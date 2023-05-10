@@ -134,7 +134,7 @@ L'utilisateur pourra voir en bas de page du site les informations générales ai
 
 <ins>Description</ins> :  
 Pour un utilisateur, l’étape qui suit l’inscription sera d’ajouter des informations à son profil. Certaines seront requise et d’autres facultative. Il sera plus avantageux pour les utilisateurs de compléter leur profil au maximum pour le rendre plus attrayant aux yeux de potentiel clients.
-Cette fonctionnalité sera accéssible grace à un bouton qui situé sur la page du profil pérsonnel et qui redirigera vers le formulaire illustré sur la maquette ci-dessous.
+Cette fonctionnalité sera accessible grace à un bouton qui sera situé sur la page du profil personnel et qui redirigera vers le formulaire illustré sur la maquette ci-dessous.
 
 Les différentes informations qu’il sera possible d’ajouter au profil sont les suivantes : 
 
