@@ -153,11 +153,11 @@ Les différentes informations qu’il sera possible d’ajouter au profil sont l
 
 <ins>Critères d'acceptation</ins> :  
 
-* Bouton "complétion du profil" apparent sur le profil utilisateur  
-* Tout les champs décrits ci-dessus sont complétable  
-* Bouton "compléter" pour sauvegarder les informations entrés
+* Bouton "complétion du profil" apparent sur la page profil de l'utilisateur  
+* Tout les champs décrits ci-dessus peuvent être complété  
+* Bouton "compléter mon profil" pour sauvegarder les informations entrés dans le formulaire  
 * Message d'erreur en cas de nom complétions des champs requis  
-* Les informations entrés sont bien afficher sur le profil utilisateur  
+* Les informations entrés sont bien afficher sur la page profil de l'utilisateur  
 
 <ins>Dépendances techniques</ins> :  
 
@@ -167,8 +167,8 @@ Avoir créer un compte utilisateur et y être connecté.
 
 **Endpoints API**:  
 
-* Récupérer les informations du profil de l'utilisateur connecté : GET /utilisateur/{id_utilisateur}
-* Mettre à jour les informations du profil de l'utilisateur connecté : PUT /utilisateur/{id_utilisateur}  
+* Récupérer l'identifiant du profil de l'utilisateur connecté : GET /user/getUserId
+* Mettre à jour les informations du profil de l'utilisateur connecté : PUT /user/updateUser  
 
 **Table de la DB**:  
 
@@ -181,6 +181,7 @@ La base de données va être utilisée en mode écriture seulement dans un premi
 
 * Component Text Field du framework Vuetify qui permet l'implémentation de tout les champs sur l'image ci-dessous. 
 * Component 'date-picker' du framework Vuetify pour le champ d'entré de date de naissance.  
+* Component 'button' du framework Vuetify pour créer des boutons de redirection ou de soumission. 
 
 <ins>Exemple de résultat attendu</ins> :  
 
