@@ -363,7 +363,8 @@ La base de données va être lue pour récupérer les infos des utilisateurs rec
 
 **Endpoints API :**
 
-- Rechercher un utilisateur : GET /search
+- Rechercher un utilisateur : GET /search/:searchParam
+- Afficher la page utilisateur : GET /:userId
 
 
 ### Maquette : 
