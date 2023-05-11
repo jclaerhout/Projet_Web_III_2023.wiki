@@ -46,7 +46,10 @@ Les conventions de codage qui sont appliquées dans notre projet sont les suivan
 * la notation camelCase pour les noms de variables et de fonctions. Ex: maVariable
 * la préférence pour l'utilisation de const et let plutôt que var pour déclarer des variables.
 * Les commentaires sont également importants pour expliquer le code et les sections clés doivent être séparées par des lignes vides.   
-à compléter ( il en manque )   
+* Indentation : Utilisez des espaces pour l'indentation plutôt que des tabulations. Par défaut, il faudrait utiliser une indentation de 2 espaces
+* Nommage des composants VueJs: utiliser une notation PascalCase pour nommer les composants Vue. Par exemple : MonComposant
+* Utiliser les guillements simple pour une chaine de caractères. Par exemple : 'ma de caractères'
+* Appliquer et respecter les warnings provenant d'ESlint. Cela permettra d'avoir un code uniforme
 
 
 
