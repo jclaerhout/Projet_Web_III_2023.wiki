@@ -243,7 +243,7 @@ La base de données va être utilisée en mode écriture seulement dans un premi
 </details>
 
 ***
-### **US 9 : Suppression de photo personnelle**  -- 
+### **US 9 : Suppression de photo personnelle**  -- attribution   
 - En tant qu’utilisateur connecté, j’aimerais pouvoir supprimer des photos sur mon profil personnel
 
 <details><summary>Détails</summary>
