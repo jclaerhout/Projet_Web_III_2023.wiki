@@ -75,13 +75,32 @@ Et pour finir, nous avons suivi les étapes de connexion à la db grace à l'IP 
 
 Classez ces menaces en fonction du risque.]
 
+* Code
+> Erreurs de programmation
+> Données privés visibles
+> Accès aux pages privées
+> Attaque par force brute
+* Base de données
+> Attaque par injection
+> Fuite de données
+> Suppression de données
+* Serveur
+> Déni de service
+
+
 ### Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
+Le code de chacun est vérifié par tous les étudiants du groupe afin d'éviter les erreurs. De plus, nous avons utilisé ESLint afin d'avoir des notifications d'erreurs ou dangers.
+La base de données est hébergée sur Google cloud, un service d'hébergement mondial et fiable. Le service proposé assure un protection physique, des pare-feu et des mesures contre le DDOS. Pour la connexion il propose un service de connexion à doubles facteurs.
+Le serveur choisit est Vercel, un site fiable et sécurisé qui prend en charge les certificats SSL/TLS. Le site propose aussi une identification à deux facteurs.
+
 ### Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+
+Vercel propose une page de monitoring pour notre serveur.
 
 ## Validation de la sécurité
 
