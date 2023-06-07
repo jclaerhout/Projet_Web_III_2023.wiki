@@ -57,78 +57,11 @@ Et pour finir, nous avons suivi les étapes de connexion à la db grace à l'IP 
 **A ce stade, notre application et notre base de données sont bien hébergées et opérationnelles ici : [Photo Pro](https://photo-pro.vercel.app/)**
 
 # Sécurisation 
-## Analyse de la sécurité
 
-### Biens à protéger
+En utilisant Vercel et Google cloud SQL, notre application est sécurisée car ce sont deux service qui mettent fort l'accent la dessus.  
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
-
-### Risques
-
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
-
-* Code
-> Erreurs de programmation
-
-> Données privés visibles
-
-> Accès aux pages privées
-
-> Attaque par force brute
-
-* Base de données
-
-> Attaque par injection
-
-> Fuite de données
-
-> Suppression de données
-
-* Serveur
-
-> Déni de service
-
-
-### Contre-mesures
-
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
-
-Le code de chacun est vérifié par tous les étudiants du groupe afin d'éviter les erreurs. De plus, nous avons utilisé ESLint afin d'avoir des notifications d'erreurs ou dangers.
-La base de données est hébergée sur Google cloud, un service d'hébergement mondial et fiable. Le service proposé assure un protection physique, des pare-feu et des mesures contre le DDOS. Pour la connexion il propose un service de connexion à doubles facteurs.
-Le serveur choisit est Vercel, un site fiable et sécurisé qui prend en charge les certificats SSL/TLS. Le site propose aussi une identification à deux facteurs.
-
-### Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-
-Vercel propose une page de monitoring pour notre serveur.
-
-## Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
-
-## Cadre légal
-
-### Contraintes légales
-
-[Présentation des contraintes légales s'appliquant à votre application]
-
-### Mise en oeuvre de ces contraintes
-
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
-
-## Bilan de la sécurisation
-
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
-
+Sécurité chez Vercel : [Security-Vercel](https://vercel.com/security)  
+Sécurité chez Google cloud SQL : [Security-Google-cloud-sql](https://cloud.google.com/blog/products/databases/securely-managed-cloud-sql-databases?hl=en)  
 
 
 
