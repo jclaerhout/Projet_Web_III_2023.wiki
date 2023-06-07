@@ -13,14 +13,14 @@ Pas de vidéo à faire Pour Mr. Noël
 
 ### 3. Bilan
 
-**qualité de la réalisation**
+**Qualité de la réalisation**
 
-En se basant sur l'analyse de l'US individuelle, la qualité de la réalisation est bonne car l'implémentation couvre à 100% et mêmes un peu plu les spécificités.
+En se basant sur l'analyse de l'US individuelle, la qualité de la réalisation est bonne car l'implémentation couvre à 100% et mêmes un peu plus ses spécificités.
 En effet, je suis allé un peu plus loin en utilisant de l'auto-complétions de champ d'adresse. Pour cela j'ai du utilisé l'API google places.
 
-**difficultés rencontrées**  
+**Difficultés rencontrées**  
 
-J'ai eus des difficulté à importer l'api google sur le projet. Surtout car ça pas être fais de plusieurs façon différentes.  
+J'ai eus des difficulté à importer l'api google sur le projet. Surtout car il y a plusieurs façon différentes.  
 Au final, j'ai choisis de l'utiliser avec un module de notre framework frontend qui est Vue simplement car cette solution marchait.  
 Le module s'appelle 'vue-google-autocomplete'.
 
