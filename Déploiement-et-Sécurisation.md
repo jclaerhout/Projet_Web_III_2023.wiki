@@ -77,14 +77,23 @@ Classez ces menaces en fonction du risque.]
 
 * Code
 > Erreurs de programmation
+
 > Données privés visibles
+
 > Accès aux pages privées
+
 > Attaque par force brute
+
 * Base de données
+
 > Attaque par injection
+
 > Fuite de données
+
 > Suppression de données
+
 * Serveur
+
 > Déni de service
 
 
