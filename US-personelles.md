@@ -41,7 +41,7 @@ Le module s'appelle 'vue-google-autocomplete'.
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US]
+* [lien vers la description de la US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-8--mettre-en-ligne-des-photos-sur-son-profil-personnel-----maxence)   
 
 ### 2. Présentation de la US individuelle
 
