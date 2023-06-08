@@ -56,7 +56,43 @@ Et pour finir, nous avons suivi les étapes de connexion à la db grace à l'IP 
 
 **A ce stade, notre application et notre base de données sont bien hébergées et opérationnelles ici : [Photo Pro](https://photo-pro.vercel.app/)**
 
-# Sécurisation 
+# Sécurisation  
+
+## Analyse de la sécurité
+
+### Biens à protéger
+
+- Le code  
+- la DB  
+- et le serveur  
+
+### Risques
+
+* Code  
+> Erreurs de programmation  
+> Données privés visibles  
+> Accès aux pages privées  
+> Attaque par force brute  
+
+* Base de données  
+> Attaque par injection  
+> Fuite de données  
+> Suppression de données  
+
+* Serveur  
+> Déni de service  
+
+### Contre-mesures  
+
+Le code de chacun est vérifié par tous les étudiants du groupe afin d'éviter les erreurs. De plus, nous avons utilisé ESLint afin d'avoir des notifications d'erreurs ou dangers.  
+La base de données est hébergée sur Google cloud, un service d'hébergement mondial et fiable. Le service proposé assure un protection physique, des pare-feu et des mesures contre le DDOS. Pour la connexion il propose un service de connexion à doubles facteurs.
+Le serveur choisit est Vercel, un site fiable et sécurisé qui prend en charge les certificats SSL/TLS. Le site propose aussi une identification à deux facteurs.  
+
+### Suivi de la sécurisation  
+
+Vercel propose une page de monitoring pour notre serveur.  
+
+## Bilan de la sécurisation
 
 En utilisant Vercel et Google cloud SQL, notre application est sécurisée car ce sont deux service qui mettent fort l'accent la dessus.  
 
