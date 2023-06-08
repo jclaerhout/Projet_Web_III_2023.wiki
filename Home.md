@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Julien Claerhout | jclaerhout | [US07](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-7--completion-profil-----julien) | [Lien US] 
-Maxence Demaiffe | Slywoud | [US08](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-8--mettre-en-ligne-des-photos-sur-son-profil-personnel-----maxence) | [Lien US] 
-Victor Cotton | vict918 | [US10](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-10--cr%C3%A9ation-galerie-photo-----victor) | [Lien US] 
-Oscar Misson | MissonO | [US13](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-13--recherche-dutilisateur-----oscar) | [Lien US] 
+Julien Claerhout | jclaerhout | [US07](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-7--completion-profil-----julien) | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/tree/US-7-completion-profil) 
+Maxence Demaiffe | Slywoud | [US08](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-8--mettre-en-ligne-des-photos-sur-son-profil-personnel-----maxence) | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/tree/US8-Ajout-photo)
+Victor Cotton | vict918 | [US10](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-10--cr%C3%A9ation-galerie-photo-----victor) | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/tree/US10-gallerie-photo)
+Oscar Misson | MissonO | [US13](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-13--recherche-dutilisateur-----oscar) | [Lien US](https://github.com/jclaerhout/Projet_Web_III_2023/tree/us-oscar)
 
 
 ## Description du projet
