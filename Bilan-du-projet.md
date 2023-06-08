@@ -23,9 +23,23 @@ Grace à Vercel et Google cloud SQL.
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
 
-## Bilan de l'utilisation de Git
+## Bilan de l'utilisation de Git  
+
+Workflow git :  
+
+`Branches`  
+* main : branche de production
+* dev : branche de test de l'application compléte
+* US-n1
+* US-n2
+* US-n3
+* ...
 
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Nous avons utilisé GitHub Projet comme cela tout le projet est centralisé sur GitHub.  
+Il a toujours bien était mis à jour par tout les utilisateurs à chaque fois qu'une étape était franchie.  
+[Lien GitHub Project](https://github.com/users/jclaerhout/projects/1)  
 
 # Temps consacré au projet 
 
