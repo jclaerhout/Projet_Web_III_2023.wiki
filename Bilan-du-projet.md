@@ -10,14 +10,6 @@ Grace à Vercel et Google cloud SQL.
 
 ## Global 
 
-## Etudiant 1
-
-## Etudiant 2
-
-## Etudiant 3
-
-## Etudiant 4
-
 En général, l'on a eu une bonne collaboration au niveau des interactions grace à un serveur Discord. Quand un étudiant réalisait quelque chose ou modifiait quelque chose, il prévenait les autres de telle sorte à ce que tout le monde suive l'avancement du projet.  
 
 ## Bilan de l'utilisation de Git  
