@@ -1,4 +1,4 @@
-# Dev Web - Groupe 11 - Projet [nom_projet]
+# Dev Web - Groupe 11 - Projet Photo Pro
 
 ## Membres du groupe
 
