@@ -40,13 +40,16 @@ La connexion et déconnexion est testé, ainsi que la bar de recherche et la pag
 
 # Tests individuels
 
-## Etudiant 1
-
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+## Etudiant 1 : Julien
+
+Mon US perso 'US-7 complétion de profil' est testée entièrement avec un test en2end. Le test se connecte à l'application et complète les informations de l'utilisateur connecté.  
+[Test E2E](https://github.com/jclaerhout/Projet_Web_III_2023/blob/main/Frontend/cypress/e2e/completeProfile.cy.js)
 
 ## Etudiant 2
 
