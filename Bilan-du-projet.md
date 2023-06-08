@@ -1,10 +1,12 @@
 # Bilan de la web app réalisée
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
+Le projet n'est pas terminé à 100%. En effet, il manque pas mal de fonctionnalités. On justifie ce manque par le fait que l'on s'est concentré sur l'apprentissage et l'utilisation de diverse nouvelle technologies.  
+L'on a préféré avoir une web app complétement déployé en ligne plutôt que d'implémenter énormément de fonctionnalité qui au final se ressemble toutes dans leur conception. L'on a également préféré approfondir nos fonctionnalités, par exemple en utilisant des API externe (Google, Unsplash) pour rendre la fonctionnalité intéressante.
 
 # Points forts du projet
-
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
+ 
+Frontend , backend et base de données complétement déployé en ligne et accessible par tous.  
+Grace à Vercel et Google cloud SQL.
 
 ## Global 
 
