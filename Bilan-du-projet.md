@@ -39,10 +39,6 @@ Il a toujours bien était mis à jour par tout les utilisateurs à chaque fois q
 | Développement |      245h   |
 | **Total**     |   **382h**  |
 
-_[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
-
-_[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
-
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
