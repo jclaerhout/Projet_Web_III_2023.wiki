@@ -63,7 +63,10 @@ Pas de vidéo requise
 ### 3. Bilan
 
 L'US semble complète, la barre de recherche fonctionne et un système a été mit en place afin de supprimer les doublons lors d'une recherche d'un utilisateur ou d'un email : 
+
 ![image](https://github.com/jclaerhout/Projet_Web_III_2023/assets/75579209/2b6ac8f2-51f6-4d80-aab7-02322fc16bbb)
+
+
 La barre de recherche est accessible pour les utilisateur non connectés ainsi que les utilisateur connectés.
 Des tests end to end ont été réalisés afin de vérifier l'affichage ainsi que la redirection vers le profil de l'utilisateur recherché.
 
