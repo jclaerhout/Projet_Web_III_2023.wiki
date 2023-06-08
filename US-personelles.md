@@ -24,20 +24,7 @@ J'ai eus des difficulté à importer l'api google sur le projet. Surtout car il 
 Au final, j'ai choisis de l'utiliser avec un module de notre framework frontend qui est Vue simplement car cette solution marchait.  
 Le module s'appelle 'vue-google-autocomplete'.
 
-## US perso étudiant Victor Cotton
-
-### 1. Analyse de la US individuelle
-
-* [lien vers la description de la US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-10--cr%C3%A9ation-galerie-photo-----victor)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
-
-### 2. Présentation de la US individuelle
-
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
-
-### 3. Bilan
-
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 2 [nom étud. 2]
 
 ### 1. Analyse de la US individuelle
 
@@ -49,6 +36,27 @@ Le module s'appelle 'vue-google-autocomplete'.
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
 ### 3. Bilan
+
+## US perso Maxence Demaiffe étudiant 3   
+
+### 1. Analyse de la US individuelle
+
+* [lien vers la description de la US]
+
+### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)  
+Pas de vidéo à faire Pour Mr. Noël
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+En se basant sur l'analyse de l'US individuelle, la qualité de la réalisation n'est pas très bonne car j'ai eu beaucoup de problèmes.   
+En effet, je suis allé un peu plus loin dans le choix pour stocker les photos et les récupérer.   
+**Difficultés rencontrées**  
+
+J'ai eus des difficulté avec le stockage de photo dans des dossiers et beaucoup de problèmes avec la récupération de photos en fonction du ´id_user´ de l'utilisateur connecté et des photos qu'il possède.
 
 ## US perso étudiant 4 Misson Oscar
 
