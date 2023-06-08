@@ -24,11 +24,11 @@ J'ai eus des difficulté à importer l'api google sur le projet. Surtout car il 
 Au final, j'ai choisis de l'utiliser avec un module de notre framework frontend qui est Vue simplement car cette solution marchait.  
 Le module s'appelle 'vue-google-autocomplete'.
 
-## US perso étudiant 2 [nom étud. 2]
+## US perso étudiant Victor Cotton
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-10--cr%C3%A9ation-galerie-photo-----victor)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
 ### 2. Présentation de la US individuelle
