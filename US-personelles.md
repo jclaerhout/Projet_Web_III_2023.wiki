@@ -44,10 +44,6 @@ En se basant sur l'analyse de l'US individuelle,l'US implémentée dans le cadre
 **Difficultés rencontrées**  
 Il n'y pas eu de réelles difficultées lors de ce projet, à part l'utilisation du CSS qui fut été assez capricieuse. De plus, j'aurais aimé aller plus loins dans le développement de ce projet, en permettant de rendre ce projet de plateforme photos 100% fonctionnelle.
 
-J'ai eus des difficulté à importer l'api google sur le projet. Surtout car il y a plusieurs façon différentes.  
-Au final, j'ai choisis de l'utiliser avec un module de notre framework frontend qui est Vue simplement car cette solution marchait.  
-Le module s'appelle 'vue-google-autocomplete'.
-
 ## US perso Maxence Demaiffe étudiant 3   
 
 ### 1. Analyse de la US individuelle
