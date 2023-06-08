@@ -50,17 +50,25 @@ Le module s'appelle 'vue-google-autocomplete'.
 
 ### 3. Bilan
 
-## US perso étudiant 4 [nom étud. 4]
+## US perso étudiant 4 Misson Oscar
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/jclaerhout/Projet_Web_III_2023/wiki/Backlog#us-13--recherche-dutilisateur-----oscar)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+Pas de vidéo requise
 
 ### 3. Bilan
+
+L'US semble complète, la barre de recherche fonctionne et un système a été mit en place afin de supprimer les doublons lors d'une recherche d'un utilisateur ou d'un email : 
+![image](https://github.com/jclaerhout/Projet_Web_III_2023/assets/75579209/2b6ac8f2-51f6-4d80-aab7-02322fc16bbb)
+La barre de recherche est accessible pour les utilisateur non connectés ainsi que les utilisateur connectés.
+Des tests end to end ont été réalisés afin de vérifier l'affichage ainsi que la redirection vers le profil de l'utilisateur recherché.
+
+La mise en place dans le frontend fut un peu compliqué, l'architecture choisie et le langage Vue étant une découverte, la mise en place de la barre de recherche en tant que composant posait problème. J'ai du adapter le tout et implémenter la barre de recherche dans le App.vue afin d'avoir une recherche ne déplaçant pas tous les composants du site.
+
+La requête SQL fut aussi un point important du travail car celle-ci prend les données sur plusieurs tables et fait un CASE.
 
 
